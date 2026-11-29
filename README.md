@@ -1,5 +1,7 @@
 # EGA in English: Grothendieck's *Éléments de géométrie algébrique*, Chapters 0–IV
 
+**Read online:** EGA ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/ega/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+
 An English translation of Alexander Grothendieck's *Éléments de géométrie algébrique* (EGA, *Elements of Algebraic
 Geometry*), written with the collaboration of Jean Dieudonné: the Introduction and Chapters 0–IV, first published in
 the *Publications mathématiques de l'IHÉS* 4, 8, 11, 17, 20, 24, 28 and 32 (1960–1967).
