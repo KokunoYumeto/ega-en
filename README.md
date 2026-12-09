@@ -45,7 +45,7 @@ All editions of EGA, FGA and SGA made in this project are listed in
 
 ## Contents
 
-The current release is [v2026-11-14-english-edition](https://github.com/KokunoYumeto/ega-en/releases/tag/v2026-11-14-english-edition): [the PDF](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-11-14-english-edition/EGA_EN.pdf) and [the LaTeX sources (ZIP)](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-11-14-english-edition/EGA_EN_tex_sources.zip).
+The current release is [v2026-11-14-english-edition](https://github.com/KokunoYumeto/ega-en/releases/tag/v2026-11-14-english-edition): [the PDF](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-11-14-english-edition/EGA_EN_20261209.pdf) and [the LaTeX sources (ZIP)](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-11-14-english-edition/EGA_EN_tex_sources_20261209.zip), rebuilt on 9 December 2026: in IV, 6.13.6 the margin mark of page IV-2 | 169 now stands where that page begins, at condition (ii) of the statement. The files of 14 November stay in the release.
 
 [pdf/EGA_EN.pdf](pdf/EGA_EN.pdf) is the whole translation in one PDF: the Introduction; Chapter 0, §§1–23;
 Chapters I–IV; and the bibliographies, indexes, errata and addenda of the original volumes, each after the chapter it
