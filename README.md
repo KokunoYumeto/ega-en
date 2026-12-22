@@ -17,13 +17,12 @@ The text is AI-translated from the French transcription in [ega-fr](https://gith
   checked, corrected and assembled.
 
 The mathematics, the numbering and the cross-references follow the French transcription. The French transcription
-is being checked page by page against the printed volumes, and the corrections from that check are carried into this
-translation.
+was checked page by page against the printed volumes from 1 to 5 November 2026, and the corrections from that check have
+been carried into this translation.
 
 ## Status
 
-The translation is complete. Errors may remain; corrections from the check of the French transcription continue to
-be carried into this translation.
+The translation is complete, with the corrections from the check of the French transcription. Errors may remain.
 
 ## Other editions of EGA
 
