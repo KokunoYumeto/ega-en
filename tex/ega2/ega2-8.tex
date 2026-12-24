@@ -1236,69 +1236,37 @@ of $X$ (\hyperref[II.2.3.14]{2.3.14}).
 
 \begin{remark}[8.3.9]
 \label{II.8.3.9}
-The punctured affine cone corresponding to the graded $\mathcal{O}_Y$-algebra
-$\mathcal{O}_Y[T]$ ($T$ an indeterminate) is identified with
-$G_m=\operatorname{Spec}(\mathcal{O}_Y[T,T^{-1}])$, since it is none other than
-$C_T$, as we saw in (\hyperref[II.8.3.2]{8.3.2}) (see
-(\hyperref[II.8.4.4]{8.4.4}) for a more general result). This prescheme
-is canonically endowed with a structure of ``\emph{commutative $Y$-group
-scheme}''. This is a notion that will be developed in detail later,
-and that can be summarized briefly here as follows. A $Y$-group
-scheme is a $Y$-scheme $G$ endowed with two $Y$-morphisms
-$p:G\times_YG\to G$ and $s:G\to G$ that satisfy the conditions formally
-analogous to the axioms of the composition law and of the symmetry map
-in a group: the diagram
+The punctured affine cone corresponding to the graded $\mathcal{O}_Y$-algebra $\mathcal{O}_Y[T]$ ($T$ an indeterminate) is identified with $G_m=\operatorname{Spec}(\mathcal{O}_Y[T,T^{-1}])$, since it is just $C_T$, as we saw in (\hyperref[II.8.3.2]{8.3.2}) (see (\hyperref[II.8.4.4]{8.4.4}) for a more general result). This prescheme is canonically endowed with the structure of a ``\emph{commutative $Y$-group scheme}''. This is a notion that will be developed in detail later, and that we can briefly summarize here as follows. A $Y$-group scheme is a $Y$-scheme $G$ equipped with two $Y$-morphisms $p:G\times_YG\to G$ and $s:G\to G$ satisfying conditions formally analogous to the axioms for the composition law and the inversion map in a group: the diagram
 \[
-  \xymatrix{
-    G\times G\times G \ar[r]^{p\times1}\ar[d]_{1\times p}
-      & G\times G \ar[d]^{p} \\
-    G\times G \ar[r]_{p} & G
-  }
+\xymatrix{
+G\times G\times G \ar[r]^{p\times1}\ar[d]_{1\times p}
+& G\times G \ar[d]^{p} \\
+G\times G \ar[r]_{p} & G
+}
 \]
-must be commutative (``associativity''), and we must have a condition which
-corresponds, for groups, to the fact that the maps
+must commute (``associativity''), and we must impose a condition corresponding to the fact that in a group the maps
 \[
-  (x,y)\to(x,x^{-1},y)\to(x,x^{-1}y)\to x(x^{-1}y)
+(x,y)\to(x,x^{-1},y)\to(x,x^{-1}y)\to x(x^{-1}y)
 \]
 and
 \[
-  (x,y)\to(x,x^{-1},y)\to(x,yx^{-1})\to(yx^{-1})x
+(x,y)\to(x,x^{-1},y)\to(x,yx^{-1})\to(yx^{-1})x
 \]
-must both reduce to $(x,y)\to y$; the sequence of morphisms
-corresponding, for example, to the first composite map is
+must both reduce to $(x,y)\mapsto y$; the sequence of morphisms corresponding, for example, to the first composite map is
 \[
-  G\times G\xrightarrow{(1,s)\times1}G\times G\times G
-  \xrightarrow{1\times p}G\times G\xrightarrow{p}G
+G\times G\xrightarrow{(1,s)\times1}G\times G\times G
+\xrightarrow{1\times p}G\times G\xrightarrow{p}G,
 \]
-and the reader will write the second sequence similarly.
+and the reader will write down the second sequence in the same way.
 
 \oldpage[II]{167}
-It is immediate (\hyperref[I.3.4.3]{\textbf{I}, 3.4.3}) that giving a structure
-of $Y$-group scheme on a $Y$-scheme $G$ is equivalent to giving, for
-\emph{every} $Y$-prescheme $Z$, a \emph{group} structure on
-the set $\operatorname{Hom}_Y(Z,G)$, these structures having to be such that
-for every $Y$-morphism $Z\to Z'$, the corresponding map
-$\operatorname{Hom}_Y(Z',G)\to\operatorname{Hom}_Y(Z,G)$ is a
-group homomorphism. In the particular case of $G_m$ that we are
-considering here, $\operatorname{Hom}_Y(Z,G)$ is identified with the set of
-$Z$-sections of $Z\times_YG_m$ (\hyperref[I.3.3.14]{\textbf{I}, 3.3.14}), hence with
-the set of $Z$-sections of
-$\operatorname{Spec}(\mathcal{O}_Z[T,T^{-1}])$; finally, the same
-reasoning as in (\hyperref[I.3.3.15]{\textbf{I}, 3.3.15}) shows that this
-set is canonically identified with the set of \emph{invertible} elements
-of the ring $\Gamma(Z,\mathcal{O}_Z)$, and the group structure on this
-set is the structure coming from multiplication in the ring
-$\Gamma(Z,\mathcal{O}_Z)$. The reader may verify that the morphisms $p$
-and $s$ considered above are obtained in the following way: by
-(\hyperref[II.1.2.7]{1.2.7}) and
-(\hyperref[II.1.4.6]{1.4.6}) they correspond to homomorphisms of $\mathcal{O}_Y$-algebras
+It is immediate (\hyperref[I.3.4.3]{\textbf{I}, 3.4.3}) that giving a $Y$-group scheme structure on a $Y$-scheme $G$ is equivalent to giving, for \emph{every} $Y$-prescheme $Z$, a \emph{group} structure on the set $\operatorname{Hom}_Y(Z,G)$, in such a way that for every $Y$-morphism $Z\to Z'$, the corresponding map $\operatorname{Hom}_Y(Z',G)\to\operatorname{Hom}_Y(Z,G)$ is a group homomorphism. In the particular case of $G_m$ we are considering here, $\operatorname{Hom}_Y(Z,G)$ is identified with the set of $Z$-sections of $Z\times_YG_m$ (\hyperref[I.3.3.14]{\textbf{I}, 3.3.14}), and hence with the set of $Z$-sections of $\operatorname{Spec}(\mathcal{O}_Z[T,T^{-1}])$; finally, the same reasoning as in (\hyperref[I.3.3.15]{\textbf{I}, 3.3.15}) shows that this set is canonically identified with the set of \emph{invertible} elements of the ring $\Gamma(Z,\mathcal{O}_Z)$, and the group structure on this set is the one given by multiplication in the ring $\Gamma(Z,\mathcal{O}_Z)$. The reader can check that the morphisms $p$ and $s$ considered above are obtained as follows: by (\hyperref[II.1.2.7]{1.2.7}) and (\hyperref[II.1.4.6]{1.4.6}), they correspond to homomorphisms of $\mathcal{O}_Y$-algebras
 \begin{align*}
-  \pi &: \mathcal{O}_Y[T,T^{-1}]
-  \to\mathcal{O}_Y[T,T^{-1},T',T'^{-1}]\\
-  \sigma &: \mathcal{O}_Y[T,T^{-1}]\to\mathcal{O}_Y[T,T^{-1}]
+\pi &: \mathcal{O}_Y[T,T^{-1}]
+\to\mathcal{O}_Y[T,T^{-1},T',T'^{-1}]\\
+\sigma &: \mathcal{O}_Y[T,T^{-1}]\to\mathcal{O}_Y[T,T^{-1}]
 \end{align*}
-and are entirely determined by giving $\pi(T)=TT'$ and
-$\sigma(T)=T^{-1}$.
+and are completely determined by specifying $\pi(T)=TT'$ and $\sigma(T)=T^{-1}$.
 
 This being so, $G_m$ can be considered as a ``\emph{universal domain of
 operators}'' for every \emph{affine cone}
@@ -1343,9 +1311,7 @@ a notion of ``\emph{affine cone}'' structure on every affine $Y$-scheme,
 defined in a ``geometric'' way, without recourse to a previously given grading.
 
 \oldpage[II]{168}
-We will not develop this point of view further here, and we leave it to the
-reader to formulate precisely the definitions and results that
-correspond to the preceding indications.
+We will not develop this point of view any further here, and leave it to the reader to formulate precisely the definitions and results corresponding to the sketch just given.
 \end{remark}
 
 \subsection{Projective closure of a vector bundle}
@@ -2684,10 +2650,7 @@ of finitely many integral and integrally closed rings
 \subsection{Grauert's ampleness criterion: statement}
 \label{subsection:II.8.9}
 
-We propose to show that the properties proved in
-(\hyperref[II.8.8.2]{8.8.2}) \emph{characterize} the
-$\mathcal{O}_X$-modules ample for $f$, and, more precisely, to prove the
-following criterion:
+We propose to show that the properties proved in (\hyperref[II.8.8.2]{8.8.2}) \emph{characterize} the $\mathcal{O}_X$-modules ample relative to $f$, and more precisely to prove the following criterion:
 
 \begin{theorem}[8.9.1]
 \label{II.8.9.1}
@@ -3378,10 +3341,7 @@ follows in this case from (\hyperref[II.6.1.15]{6.1.15}).
 
 \begin{env}[8.11.4]
 \label{II.8.11.4}
-We will now see that, in Grauert's criterion
-(\hyperref[II.8.9.1]{8.9.1}), one can often assert that the prescheme
-$C$ and the ``contraction'' $q$ are determined in an \emph{essentially
-unique} way.
+We will now see that, in Grauert's criterion (\hyperref[II.8.9.1]{8.9.1}), one can often say that the prescheme $C$ and the ``contraction'' $q$ are determined in an essentially unique way.
 \end{env}
 
 \begin{lemma}[8.11.5]
@@ -4445,16 +4405,9 @@ The question is local on $Y$, and the verification is done as in
 
 \begin{remark}[8.14.11]
 \label{II.8.14.11}
-In Chapter III (\hyperref[III.2.3.1]{\textbf{III}, 2.3.1}), we will see that
-when $Y$ is \emph{locally Noetherian} and $\mathcal{S}$ is a
-quasi-coherent graded $\mathcal{O}_Y$-algebra \emph{of finite type} (in which
-case
-
+In Chapter III (\hyperref[III.2.3.1]{\textbf{III}, 2.3.1}), we will see that when $Y$ is \emph{locally Noetherian} and $\mathcal{S}$ is a quasi-coherent graded $\mathcal{O}_Y$-algebra \emph{of finite type} (in which case
 \oldpage[II]{201}
-we can take $X'=X$), the homomorphism $\alpha$
-(\hyperref[II.8.14.5.4]{8.14.5.4}) is \textbf{(TN)}-\emph{bijective} for
-every quasi-coherent graded $\mathcal{S}$-module $\mathcal{M}$ satisfying
-condition \textbf{(TF)}.
+we can take $X'=X$), the homomorphism $\alpha$ (\hyperref[II.8.14.5.4]{8.14.5.4}) is \textbf{(TN)}-\emph{bijective} for every quasi-coherent graded $\mathcal{S}$-module $\mathcal{M}$ satisfying condition \textbf{(TF)}.
 \end{remark}
 
 \begin{remark}[8.14.12]

@@ -106,36 +106,12 @@ when $\sh{T}_i$ is \emph{exact}, this property is replaced by a property of
 
 \begin{env}[6.1.3]
 \label{III.6.1.3}
-In \hyperref[section:III.6]{Sections~6} and \hyperref[section:III.7]{7} we systematically use \emph{hypercohomology}, taking
-\emph{complexes} of sheaves rather than sheaves as arguments throughout,
-although the necessity of this point of view will become apparent
-only in later chapters.  The cohomological formalism developed here
-will moreover become more transparent in the chapter of this
-Treatise devoted to the development of an algebra of cohomological functors of coherent
-sheaves, including the formalism of duality.  This, however, will
-require developments beyond the scope of the present chapter.
+In \S\S~\hyperref[section:III.6]{6} and~\hyperref[section:III.7]{7} we have made systematic use of hypercohomology, taking complexes of sheaves rather than sheaves as arguments everywhere, although the need for this point of view will not become apparent until later chapters. The cohomological formalism developed here will, moreover, become more transparent in the chapter of this Treatise devoted to working out an algebra of cohomological functors of coherent sheaves, including the formalism of duality. But that will require developments beyond the scope of this chapter.
 \end{env}
 
 \begin{env}[6.1.4]
 \label{III.6.1.4}
-For brevity, let $K^\bullet$ and $K'^\bullet$ be two complexes in
-an abelian category $\boldsymbol{C}$.  We shall call a morphism of
-complexes $f:K^\bullet\longrightarrow K'^\bullet$
-a \emph{homotopism} if there is a morphism
-$g:K'^\bullet\to K^\bullet$ such that both composites
-$f\circ g$ and $g\circ f$ are \emph{homotopic to the identity} (by abuse
-of language, when such a homotopism exists we shall also say that
-$K^\bullet$ and $K'^\bullet$ are \emph{homotopic}).
-
-Suppose that the \emph{hypercohomology} of a covariant additive functor
-$T:\boldsymbol{C}\to\boldsymbol{C}'$, with values in an abelian category
-$\boldsymbol{C}'$, can be defined relative to a complex of
-$\boldsymbol{C}$ \sref[0]{0.11.4.3}.  It is then immediate that a
-homotopism $K^\bullet\to K'^\bullet$ of complexes of $\boldsymbol{C}$ canonically defines an
-\emph{isomorphism} $\mathbf{R}^\bullet T(K^\bullet)
-\to
-\mathbf{R}^\bullet T(K'^\bullet)$
-on hypercohomology \emph{(loc.\ cit.)}.
+For brevity, given two complexes $K^\bullet$, $K'^\bullet$ in an abelian category $\boldsymbol{C}$, we will say that a morphism of complexes $f:K^\bullet\longrightarrow K'^\bullet$ is a homotopy equivalence if there is a morphism $g:K'^\bullet\to K^\bullet$ such that the composites $f\circ g$ and $g\circ f$ are both homotopic to the identity (by an abuse of language, when there is such a homotopy equivalence, we will also say that $K^\bullet$ and $K'^\bullet$ are homotopic). When the hypercohomology of an additive covariant functor $T$ from $\boldsymbol{C}$ to an abelian category $\boldsymbol{C}'$ can be defined with respect to a complex of $\boldsymbol{C}$ \sref[0]{0.11.4.3}, it is immediate that a homotopy equivalence $K^\bullet\to K'^\bullet$ of complexes of $\boldsymbol{C}$ canonically defines an isomorphism $\mathbf{R}^\bullet T(K^\bullet)\to\mathbf{R}^\bullet T(K'^\bullet)$ on hypercohomology (loc. cit.).
 \end{env}
 
 
@@ -1738,20 +1714,7 @@ conclusion.
 
 \begin{env}[6.5.15]
 \label{III.6.5.15}
-The theory developed above for two complexes
-$\sh P_\bullet,\sh Q_\bullet$ of quasi-coherent sheaves on two
-$S$-preschemes $X$ and $Y$ extends without difficulty to an
-arbitrary finite family of $S$-preschemes $X^{(i)}$
-$(1\leq i\leq m)$, each equipped with a complex
-$\sh P_\bullet^{(i)}$ of quasi-coherent
-$\sh O_{X^{(i)}}$-modules.  If $Z=X^{(1)}\times_SX^{(2)}\times_S\ldots\times_SX^{(m)}$
-one thereby defines a quasi-coherent $\sh O_Z$-module $\shTor_q^S
-\bigl(\sh P_\bullet^{(1)},\sh P_\bullet^{(2)},\ldots,
-\sh P_\bullet^{(m)}\bigr)$.
-We leave the development of the theory in this general case to
-the reader, and record only, for later reference, the $E_2$-term
-of the second, regular spectral sequence whose abutment is this
-hypertor:
+The theory developed above for two complexes $\sh P_\bullet$, $\sh Q_\bullet$ of quasi-coherent sheaves on two $S$-preschemes $X$, $Y$ extends readily to the case where we consider any finite number of $S$-preschemes $X^{(i)}$ ($1\leqslant i\leqslant m$) and, on each $X^{(i)}$, a complex $\sh P_\bullet^{(i)}$ of quasi-coherent $\sh O_{X^{(i)}}$-modules; if $Z=X^{(1)}\times_SX^{(2)}\times_S\ldots\times_SX^{(m)}$, this defines a quasi-coherent $\sh O_Z$-module $\shTor_q^S \bigl(\sh P_\bullet^{(1)},\sh P_\bullet^{(2)},\ldots, \sh P_\bullet^{(m)}\bigr)$. We leave it to the reader to develop the theory in this general case, and will only write down, for later reference, the $E_2$-term of the second (regular) spectral sequence whose abutment is $\shTor_\bullet^S\bigl(\sh P_\bullet^{(1)},\sh P_\bullet^{(2)},\ldots,\sh P_\bullet^{(m)}\bigr)$:
 
 \oldpage[III]{153}
 
@@ -3580,23 +3543,15 @@ complexes associated with these tricomplexes.
 
 \begin{env}[6.8.1]
 \label{III.6.8.1}
-Retain the hypotheses and notation of \sref{III.6.7.11}; in
-particular, the complexes $\sh P_\bullet^{(i)}$ are \emph{bounded
-below}.  Let $(I_j)_{j\in J}$ be a partition of the index set $I$.
-We seek an ``associativity'' relation between $\mathfrak{Tor}_n^S
-\bigl(
-(f_i)_{i\in I};
-(\sh P_\bullet^{(i)})_{i\in I}
-\bigr)$
-and the ``partial'' hypertors
+With the hypotheses and notation of \sref{III.6.7.11} (and in particular with the $\sh P_\bullet^{(i)}$ assumed bounded below), suppose we are given a partition $(I_j)_{j\in J}$ of the index set $I$; we propose to give an ``associativity'' relation between the hyper-Tor $\mathfrak{Tor}_n^S \bigl( (f_i)_{i\in I}; (\sh P_\bullet^{(i)})_{i\in I} \bigr)$ and each of the ``partial'' hyper-Tor
 \[
-  \mathscr T_{\bullet j}
-  =
-  \mathfrak{Tor}_\bullet^S
-  \bigl(
-    (f_i)_{i\in I_j};
-    (\sh P_\bullet^{(i)})_{i\in I_j}
-  \bigr).
+\mathscr T_{\bullet j}
+=
+\mathfrak{Tor}_\bullet^S
+\bigl(
+(f_i)_{i\in I_j};
+(\sh P_\bullet^{(i)})_{i\in I_j}
+\bigr).
 \]
 \oldpage[III]{165}
 
@@ -3654,22 +3609,17 @@ and whose $E_2$-term is
 \end{proposition}
 
 \begin{proof}
-Here $Y$ is canonically identified with
-$Z^{(1)}\times_SZ^{(2)}$, where
+In this statement we have canonically identified $Y$ with the product $Z^{(1)}\times_SZ^{(2)}$, where
 \[
-  Z^{(1)}
-  =
-  Y^{(1)}\times_S\ldots\times_SY^{(r)}
-  \quad\hbox{and}\quad
-  Z^{(2)}
-  =
-  Y^{(r+1)}\times_S\ldots\times_SY^{(m)}.
+Z^{(1)}
+=
+Y^{(1)}\times_S\ldots\times_SY^{(r)}
+\quad\hbox{and}\quad
+Z^{(2)}
+=
+Y^{(r+1)}\times_S\ldots\times_SY^{(m)}.
 \]
-It is enough to treat the case in which $S$ and all the
-$Y^{(i)}$ are \emph{affine}.  The passage from this case to the general
-one uses the methods of \sref{III.6.7.1} and
-\sref{III.6.7.2}; the details are left to the reader.  Thus it is
-enough to prove the following affine statement.
+We will restrict ourselves to the case where $S$ and the $Y^{(i)}$ are affine; the methods developed in \sref{III.6.7.1} and \sref{III.6.7.2} take us from this special case to the general case, and we leave the details of the argument (which presents no difficulty) to the reader. We will therefore prove the following corollary.
 \end{proof}
 
 \begin{corollary}[6.8.3]
@@ -4026,13 +3976,7 @@ and whose $E_2$-terms are respectively as follows.
 \end{proposition}
 
 \begin{proof}
-The sequence $(e)$ is precisely the associativity sequence of
-\sref{III.6.8.2}, with $r=m$.  To define the other two spectral
-sequences, it is again enough to treat the case in which $S$, $S'$,
-and the $Y^{(i)}$ are affine.  The passage to the general case uses
-the methods of \sref{III.6.7.1} and \sref{III.6.7.2} and is left to
-the reader.  Thus it remains to prove the following affine
-statement.
+Sequence $(e)$ is just the associativity sequence of \sref{III.6.8.2} for $r=m$. To define the other two spectral sequences, we will again restrict ourselves to the case where $S$, $S'$ and the $Y^{(i)}$ are affine; the passage to the general case follows the methods of \sref{III.6.7.1} and \sref{III.6.7.2} and is left to the reader. We will therefore prove the
 \end{proof}
 
 \begin{corollary}[6.9.4]
@@ -4137,16 +4081,11 @@ and
 \end{corollary}
 
 \begin{proof}
-We do not return to the first of these spectral functors, which was
-treated in \sref{III.6.8.3} and is included here only for reference.
-To define the others, consider for each $i$ a finite affine open
-covering $\mathfrak U^{(i)}$ of $X^{(i)}$, and, if
+We will not return to the first of these spectral functors, which was treated in \sref{III.6.8.3} and is included here only as a reminder. To define the others, let us take, for each $i$, a finite affine open covering $\mathfrak U^{(i)}$ of $X^{(i)}$ and, if
 \[
-  u_i:X^{\prime(i)}\longrightarrow X^{(i)}
+u_i:X^{\prime(i)}\longrightarrow X^{(i)}
 \]
-is the canonical projection, the corresponding finite affine open covering $\mathfrak U^{\prime(i)}
-=
-u_i^{-1}(\mathfrak U^{(i)})$.
+is the canonical projection, the corresponding finite affine open covering $\mathfrak U^{\prime(i)}=u_i^{-1}(\mathfrak U^{(i)})$.
 
 By \sref{III.6.6.6}, the common abutment is obtained by choosing,
 for $1\leq i\leq m$, a projective Cartan--Eilenberg resolution

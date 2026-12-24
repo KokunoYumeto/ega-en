@@ -2,7 +2,7 @@
 \label{section:IV.18}
 \egalabel{IV.18}{18}
 
-In the present section we study various properties peculiar to \'etale morphisms.  Moreover, the notion of an \'etale morphism makes it possible to develop, in a very natural way, Nagata's theory of Henselian rings, as well as that of strictly local rings.  These rings play an important role in many recent developments, appearing whenever one needs a process of ``localisation'' finer than that furnished by the Zariski topology (cf.\ for example~[43]), pending the appearance of the chapter of our Treatise devoted to the study of the ``\'etale topology.''
+In this section we study various properties specific to étale morphisms. Moreover, the notion of an étale morphism gives a very natural way to develop Nagata's theory of Henselian rings, as well as the theory of strictly local rings. These rings play an important role in many recent developments: they come in whenever we need a finer process of ``localization'' than the one the Zariski topology provides (see, for example, [43], while we await the appearance of the chapter of our Treatise devoted to the ``étale topology'').
 
 \subsection{A remarkable equivalence of categories.}
 \label{subsection:IV.18.1}
@@ -1152,10 +1152,7 @@ For every smooth morphism $f:X\to S$, the canonical map
 \end{theorem}
 
 \begin{proof}
-The datum of a $\boldsymbol{k}(s)$-section of $X_s$ is equivalent to that of a point $x\in X$ above $s$ rational over $\boldsymbol{k}(s)$, and it is a matter of proving that there exists an $S$-section $u:S\to X$ such that $u(s)=x$.
-Taking into account \sref{IV.17.16.3},~(i), we can suppose that $f$ is \emph{\'etale}.
-Then the conclusion follows from the criterion \sref{IV.18.5.11}, \emph{b)}.
-(The reader will note that by virtue of this criterion, the validity of \sref{IV.18.5.17} for a given local ring $A$ is necessary and sufficient for $A$ to be Henselian.)
+Giving a $\boldsymbol{k}(s)$-section of $X_s$ is equivalent to giving a point $x\in X$ above $s$ that is rational over $\boldsymbol{k}(s)$, and we have to prove that there is an $S$-section $u:S\to X$ such that $u(s)=x$. Taking into account (\hyperref[IV.17.16.3]{17.16.3}, (i)), we may assume that $f$ is étale. The conclusion then follows from the criterion (\hyperref[IV.18.5.11]{18.5.11}, $b)$). (The reader will note that, by virtue of this criterion, \sref{IV.18.5.17} holds for a given local ring $A$ if and only if $A$ is Henselian.)
 \end{proof}
 
 \begin{remark}[18.5.18]
@@ -1272,8 +1269,7 @@ Furthermore, it follows from \sref{IV.17.3.5} that for $\lambda\leq\mu$, $A_\mu$
 The Henselization of a local ring $A$ is the inductive limit of the inductive system $(A_\lambda,\vphi_{\mu\lambda})$, denoted ${}^h\!A$, defined in \sref{IV.18.6.4}.
 \end{definition}
 
-This definition does not depend on the choice of $\mathfrak{E}$; if $\mathfrak{E}'$ is another set having the same property as $\mathfrak{E}$, and $\mathfrak{S}'$ the subset of $\mathfrak{E}'$ consisting of the strictly essentially \'{e}tale $A$-algebras, it follows from \sref{IV.18.6.3},~(ii) that, for the preorder relations considered, $\mathfrak{S}$ and $\mathfrak{S}'$ are \emph{cofinal} in $\mathfrak{S}''=\mathfrak{S}\cup\mathfrak{S}'$, so they give the same inductive limit up to an isomorphism.
-We shall moreover see below \sref{IV.18.6.6},~(i) and~(ii) that ${}^h\!A$ and the canonical homomorphism $A\to{}^h\!A$ are the solution of a universal problem, and are therefore determined up to a unique isomorphism.
+This definition only appears to depend on the choice of $\mathfrak{E}$; if $\mathfrak{E}'$ is another set of essentially étale local $A$-algebras with the same property as $\mathfrak{E}$, and $\mathfrak{S}'$ is the subset of $\mathfrak{E}'$ consisting of the strictly essentially étale $A$-algebras, it follows from (\hyperref[IV.18.6.3]{18.6.3}, (ii)) that, for the preorder relations in question, $\mathfrak{S}$ and $\mathfrak{S}'$ are \emph{cofinal} in $\mathfrak{S}''=\mathfrak{S}\cup\mathfrak{S}'$, and so give the same inductive limit up to isomorphism. In fact, we will see below (\hyperref[IV.18.6.6]{18.6.6}, (i) and (ii)) that ${}^h\!A$ and the canonical homomorphism $A\to{}^h\!A$ together give a solution to a universal problem, so they are determined up to unique isomorphism.
 
 One will observe that if $A$ is a field, then evidently ${}^h\!A=A$.
 In the general case, ${}^h\!A$ is also the Henselization of all the $A$-algebras that are strictly essentially \'{e}tale $A_\lambda$ ($\lambda\in\mathfrak{S}$), since if $B$ is an $A_\lambda$-algebra that is strictly essentially \'{e}tale, $B$ is also an $A$-algebra that is strictly essentially \'{e}tale \sref{IV.18.6.1}, so (up to an $A$-isomorphism) one of the $A_\mu$ for $\mu\geq\lambda$, and the $A_\mu$ such that $\mu\geq\lambda$ and that $A_\mu$ is an $A_\lambda$-algebra that is strictly essentially \'{e}tale form a cofinal set in the preordered set of the $A_\lambda$, by virtue of \sref{IV.18.6.1} and \sref{IV.18.6.3}.
@@ -1543,7 +1539,7 @@ This follows from \sref{IV.18.6.14} and \sref{IV.8.8.2},~(ii).
 
 \begin{env}[18.7.1]
 \label{IV.18.7.1}
-In this paragraph we denote by $\boldsymbol{P}(Z,k)$ a property of the form considered in \sref{IV.7.3.1}, where we further suppose that the property $\boldsymbol{Q}(A,k)$ satisfies the following condition:
+In this subsection we will write $\boldsymbol{P}(Z,k)$ for a property of the form considered in \sref{IV.7.3.1}, assuming in addition that the property $\boldsymbol{Q}(A,k)$ satisfies the following condition:
 
 For every separable algebraic extension $k'$ of $k$, and every local Noetherian $k'$-algebra $A$, the property $\boldsymbol{Q}(A,k)$ is \emph{equivalent} to $\boldsymbol{Q}(A,k')$.
 
@@ -2010,9 +2006,7 @@ but as every $X$-prescheme that is \'{e}tale is automatically \emph{separated} o
 \begin{remarks}[18.9.6]
 \label{IV.18.9.6}
 \begin{enumerate}[label=\emph{\roman*)}]
-  \item It is possible that, if the residue field of $A$ is of characteristic 0, the functor \sref{IV.18.9.5.1} induces even an \emph{equivalence} of the category of \'{e}tale coverings of $X$ and the category of \'{e}tale coverings of $X'$.
-  One can indeed prove this when $A$ is \emph{excellent}, using the resolution of singularities of Hironaka (M.~Artin).
-  It is plausible that an analogous statement is still true without restriction on the characteristic of the residue field, provided one restricts to the ``principal Galois'' coverings whose group has order prime to the residual characteristic (cf.~[41]).
+  \item If the residue field of $A$ has characteristic 0, the functor \sref{IV.18.9.5.1} may even induce an \emph{equivalence} between the category of étale coverings of $X$ and the category of étale coverings of $X'$. At any rate, this can be proved when $A$ is \emph{excellent}, using Hironaka's resolution of singularities (M.~Artin). It is plausible that the analogous statement still holds with no restriction on the characteristic of the residue field, provided we restrict ourselves to ``principal Galois coverings'' whose group has order prime to the residue characteristic (cf. [41]).
 
   \oldpage[IV-4]{152}
   \item One does not know whether the formal fibres of $A$ are geometrically connected (or even geometrically irreducible) when $A$ is any Henselian local ring.
@@ -2447,7 +2441,7 @@ When $Y=\operatorname{Spec}(A)$, where $A$ is an integral, integrally closed rin
 
 \begin{remark}[18.10.11]
 \label{IV.18.10.11}
-Instead of saying that $L$ is unramified over $Y$, some authors also say that $L$ is ``unramified over $K$''; we shall not follow this potentially confusing usage.
+Instead of saying that $L$ is unramified over $Y$, some authors also say that $L$ is ``unramified over $K$''; we will take care not to follow this usage, which invites confusion.
 \end{remark}
 
 One can then express \sref{IV.18.10.9} in the following form:

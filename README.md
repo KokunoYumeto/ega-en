@@ -14,7 +14,13 @@ The text is AI-translated from the French transcription in [ega-fr](https://gith
   errata; Chapter III, §§1 and 3; Chapter IV: its introduction, §§1, 16, 17 and 20, and the bibliography and
   indexes that close its first part;
 - by OpenAI Codex models (GPT-5.6 Sol, GPT-6.1 Sol): the other sections, which GPT-6 Astra (OpenAI Codex) then
-  checked, corrected and assembled.
+  checked, corrected and assembled;
+- by GPT-6.2 Sol (OpenAI, reasoning effort max), since 24 December 2026: the 244 passages, about 19,000 words, in which the two
+  authors speak to the reader, that is, the Introduction, the openings of chapters, sections and subsections, and remarks. They
+  were translated again from the French, so that an English reader hears two people talking. The earlier English of
+  these passages was accurate, but stiff; what has changed is the voice. Two readers (Claude Opus 5.6 at effort high) compared
+  every passage with the French. The instructions to the translator, the checks and the costs are in
+  [method/how_it_was_made.yaml](method/how_it_was_made.yaml).
 
 The mathematics, the numbering and the cross-references follow the French transcription. The French transcription
 was checked page by page against the printed volumes from 1 to 5 November 2026, and the corrections from that check have
@@ -23,6 +29,10 @@ been carried into this translation.
 ## Status
 
 The translation is complete, with the corrections from the check of the French transcription. Errors may remain.
+
+Where the printed French text has a slip, the English has the correct reading and a note says what the print has. Added on 24 December 2026: the
+formulas for the cubic with a double point in IV, 6.5.5 (ii); K<sub>•</sub> for K<sub>0</sub> in IV, 19.1.8; the word "local" in IV, 7.5.4 (i); a
+reference in the opening of IV, § 7. The Nullstellensatz in IV, 8.1.3 is now linked to IV, 10.4.8.
 
 ## Other editions of EGA
 
@@ -44,7 +54,7 @@ All editions of EGA, FGA and SGA made in this project are listed in
 
 ## Contents
 
-The current release is [v2026-11-14-english-edition](https://github.com/KokunoYumeto/ega-en/releases/tag/v2026-11-14-english-edition): [the PDF](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-11-14-english-edition/EGA_EN_20261209.pdf) and [the LaTeX sources (ZIP)](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-11-14-english-edition/EGA_EN_tex_sources_20261209.zip), rebuilt on 9 December 2026: in IV, 6.13.6 the margin mark of page IV-2 | 169 now stands where that page begins, at condition (ii) of the statement. The files of 14 November stay in the release.
+The current release is [v2026-12-24-english-edition](https://github.com/KokunoYumeto/ega-en/releases/tag/v2026-12-24-english-edition): [the PDF](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-12-24-english-edition/EGA_EN.pdf) and [the LaTeX sources (ZIP)](https://github.com/KokunoYumeto/ega-en/releases/download/v2026-12-24-english-edition/EGA_EN_tex_sources.zip). The [edition of 14 November 2026](https://github.com/KokunoYumeto/ega-en/releases/tag/v2026-11-14-english-edition), with its rebuild of 9 December, stays available; it has the earlier English of the 244 passages.
 
 [pdf/EGA_EN.pdf](pdf/EGA_EN.pdf) is the whole translation in one PDF: the Introduction; Chapter 0, §§1–23;
 Chapters I–IV; and the bibliographies, indexes, errata and addenda of the original volumes, each after the chapter it

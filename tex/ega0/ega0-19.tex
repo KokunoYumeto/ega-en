@@ -10,25 +10,16 @@
 \begin{env}[19.0.1]
 \label{0.19.0.1}
 \oldpage[0\textsubscript{IV-1}]{69}
-In Chapter~IV, we will introduce and study, among other things, an important class of morphisms of preschemes, the \emph{smooth} morphisms\footnote{Also called \emph{simple} morphisms in certain recent works (inspired by the classical terminology of ``simple point''); this terminology lends itself however to confusion, notably in the theory of algebraic groups.}.
-One of their fundamental properties (and which, together with a finiteness condition, characterizes them) is a property of \emph{lifting of morphisms}:
-if $f:X\to Y$ is a smooth morphism, $g:Y'\to Y$ a morphism, then for every morphism $h:Y''\to Y'$ making $Y''$ a prescheme ``slightly different'' from $Y'$, \emph{every $Y$-morphism $Y''\to X$ factorizes as} $Y''\xrightarrow{h}Y'\to X$.
-More precisely, let us restrict to the case where $Y=\Spec(A)$, $X=\Spec(B)$ are affine;
-$B$ is then called a \emph{formally smooth} $A$-algebra if, for every $A$-algebra $C$ and every nilpotent ideal $\mathfrak{J}$ of $C$, every $A$-homomorphism $B\to C/\mathfrak{J}$ \emph{lifts to} $B\to C\to C/\mathfrak{J}$.
-In other words, the map
+In Chapter IV, we will introduce and study, among other things, an important class of morphisms of preschemes, the \emph{smooth} morphisms\footnote{Also called \emph{simple} morphisms in some recent papers (after the classical terminology of a ``simple point''); this terminology, however, can lead to confusion, particularly in the theory of algebraic groups.}. One of their fundamental properties (and one which, together with a finiteness condition, characterizes them) is a property of \emph{lifting morphisms}: if $f:X\to Y$ is a smooth morphism and $g:Y'\to Y$ a morphism, then for every morphism $h:Y''\to Y'$ that makes $Y''$ a prescheme ``not very different'' from $Y'$, \emph{every $Y$-morphism $Y''\to X$ factors} as $Y''\xrightarrow{h}Y'\to X$. To be precise, let us restrict ourselves to the case where $Y=\Spec(A)$, $X=\Spec(B)$ are \emph{affine}; $B$ is then called a \emph{formally smooth} $A$-algebra if, for every $A$-algebra $C$ and every \emph{nilpotent} ideal $\mathfrak{J}$ of $C$, every $A$-homomorphism $B\to C/\mathfrak{J}$ can be \emph{lifted} to give $B\to C\to C/\mathfrak{J}$. In other words, the map
 \[
-  \Hom_A(B,C) \to \Hom_A(B,C/\mathfrak{J})
+\Hom_A(B,C) \to \Hom_A(B,C/\mathfrak{J})
 \]
-is \emph{surjective}.
-In many applications, $X$ will appear as a contravariant representable functor $Y'\leadsto F(Y')$ from the category of $Y$-preschemes to that of sets, so that ($\mathbf{0_{III}}$, 8.1.8) one will have $F(Y')=\Hom_Y(Y',X)$.
-In the affine case, setting $F^0(C)=F(\Spec(C))$, the verification of the fact that, under the conditions above, $F^0(C)\to F^0(C/\mathfrak{J})$ is \emph{surjective} (which can be done even without knowing that $F$ is representable) will establish that $f$ is smooth, provided the additional finiteness condition is satisfied.
+is \emph{surjective}. In many applications, $X$ will appear as the object representing a \emph{representable contravariant functor} $Y'\leadsto F(Y')$ from the category of $Y$-preschemes to that of sets, so that ($\mathbf{0_{III}}$, 8.1.8) we will have $F(Y')=\Hom_Y(Y',X)$. In the affine case, if we put $F^0(C)=F(\Spec(C))$, checking that, under the conditions above, $F^0(C)\to F^0(C/\mathfrak{J})$ is \emph{surjective} (which can be done even \emph{without knowing} that $F$ is representable) will establish that $f$ is smooth, provided the additional finiteness condition is satisfied.
 \end{env}
 
 \begin{env}[19.0.2]
 \label{0.19.0.2}
-For \emph{topological algebras} over a topological ring $A$, there is an analogous notion of \emph{formally smooth algebra} that we will not specify here (cf.~\sref{0.19.3.1}).
-The study of these notions is first done from an elementary point of view in \S~19, then, with the aid of the properties of differentials that will be developed in \S\S~20 and 21, more delicate theorems will be proved in \S~22.
-Let us summarize here the main results on formally smooth algebras:
+For \emph{topological algebras} over a topological ring $A$, there is an analogous notion of a \emph{formally smooth} algebra that we will not specify here (cf.~\hyperref[0.19.3.1]{19.3.1}). These notions are first studied from an elementary point of view in §~19; then, with the help of the properties of differentials to be developed in §§~20 and 21, we will prove more delicate theorems in §~22. Let us summarize here the main results on formally smooth algebras:
 
 \medskip\noindent I. ---
 Let $A$, $B$ be two Noetherian local rings, $\varphi:A\to B$ a local homomorphism, $k$ the residue field of $A$, and let $B_0=B\otimes_A k$;
@@ -57,8 +48,7 @@ The interest in the study of formally smooth Noetherian local rings over another
 if $X$ and $Y$ are locally Noetherian preschemes, $f:X\to Y$ a morphism locally of finite type, then, for $f$ to be smooth, it is necessary and sufficient that for every $x\in X$, the ring $\sh{O}_x$ be formally smooth over $\sh{O}_{f(x)}$.
 In particular, if $Y=\Spec(k)$, where $k$ is a perfect field, to say that $f$ is smooth is equivalent to saying that $X$ is a \emph{regular} prescheme.
 
-\medskip\noindent V. ---
-Finally, we will see in \S\S~20, 21, and 22 that the notion of formally smooth algebra is introduced naturally in the theory of \emph{K\"ahler differentials}, the two theories shedding light on each other.
+\medskip\noindent \textbf{V.} --- Finally, we will see in §§~20, 21 and 22 that the notion of a formally smooth algebra arises naturally in the theory of \emph{Kähler differentials}, the two theories shedding light on each other.
 \end{env}
 
 \begin{env}[19.0.3]
@@ -67,7 +57,7 @@ Throughout this section and the following ones, topological rings and modules wi
 the topological rings considered will be assumed to be \emph{commutative}, unless explicit mention to the contrary.
 Recall that if $A$ and $B$ are two topological rings, $\rho:A\to B$ a ring homomorphism defining on $B$ a structure of $A$-algebra, we say that $B$ is a \emph{topological $A$-algebra} if $\rho$ is continuous for the topologies considered.
 
-For brevity, in a topological ring $A$ (resp. a topological $A$-module $M$), we will say ``fundamental system of open ideals (resp. submodules)'' instead of ``fundamental system of neighbourhoods of $0$ consisting of ideals (resp. submodules)''.
+For brevity, in a topological ring $A$ (resp. a topological $A$-module $M$), we will say ``\emph{fundamental system of} \emph{open ideals} (resp. \emph{submodules})'' instead of ``fundamental system of neighbourhoods of 0 consisting of ideals (resp. submodules)''.
 
 Given a topological ring $A$ and a topological $A$-module $M$, the sets $\mathfrak{J}M$, where $\mathfrak{J}$ ranges over a fundamental system of open ideals in $A$, form a fundamental system of open submodules of a topology on $M$ making $M$ a topological $A$-module, called the topology \emph{derived} from that of $A$.
 
@@ -426,19 +416,11 @@ $P\otimes_AA'=\operatorname{Coker}(u\otimes1)$ is projective, hence flat, it fol
 
 \begin{remark}[19.1.15]
 \label{0.19.1.15}
-The notion dual to that of a formally left invertible homomorphism is that of a \emph{formally right invertible} homomorphism.
-Such a continuous $A$-homomorphism $u:M\to N$ satisfies, by definition, the following condition:
-for every open submodule $W'$ of $N$, there exist an open submodule $V'\subset u^{-1}(W')$ of $M$, an open submodule $W''\subset W'$ of $N$, and a homomorphism $h:N/W''\to M/V'$ such that the canonical homomorphism $N/W''\to N/W'$ factorizes as
+The notion ``dual'' to that of a formally left-invertible homomorphism is that of a \emph{formally right-invertible} homomorphism; such a continuous $A$-homomorphism $u:M\to N$ satisfies, by definition, the following condition: for every open submodule $W'$ of $N$, there is an open submodule $V'\subset u^{-1}(W')$ of $M$, an open submodule $W''\subset W'$ of $N$, and a homomorphism $h:N/W''\to M/V'$ such that the canonical homomorphism $N/W''\to N/W'$ factors as
 \[
-  N/W''\xrightarrow{h}M/V'\xrightarrow{u'}N/W'
+N/W''\xrightarrow{h}M/V'\xrightarrow{u'}N/W',
 \]
-where $u'$ is induced by $u$ by passing to quotients.
-This implies that $u$ is a formal epimorphism.
-If there exists a continuous $\widehat A$-homomorphism $r:\widehat N\to\widehat M$ such that $\widehat u\circ r=1_{\widehat N}$, then $u$ is immediately seen to be formally right invertible.
-Under the hypotheses of \sref{0.19.1.7}, $u$ is formally right invertible if and only if every $u_\lambda$ is right invertible (that is, if $\operatorname{Ker}(u_\lambda)$ is a direct summand of $M/\mathfrak J_\lambda M$ and $u_\lambda$ is an isomorphism from a complement of $\operatorname{Ker}(u_\lambda)$ onto $N/\mathfrak J_\lambda N$).
-We leave to the reader the statements and proofs of the propositions corresponding to \sref{0.19.1.8} and \sref{0.19.1.9}:
-in the analogue of \sref{0.19.1.8}, one must suppose $M$ separated and complete and $M_n$ a projective $(A/\mathfrak J_n)$-module;
-in the analogue of \sref{0.19.1.9}, one must omit the hypothesis on the $N/\mathfrak J_\lambda N$, but instead suppose that, for every $\lambda$, $M/\mathfrak J_\lambda M$ is a projective $(A/\mathfrak J_\lambda)$-module.
+where $u'$ is induced by $u$ on the quotients. This implies that $u$ is a formal epimorphism; if there is a continuous $\widehat A$-homomorphism $r:\widehat N\to\widehat M$ such that $\widehat u\circ r=1_{\widehat N}$, we see at once that $u$ is formally right-invertible. If the conditions of \sref{0.19.1.7} are met, it is necessary and sufficient for $u$ to be formally right-invertible that the $u_\lambda$ be right-invertible (that is, that the kernel of $u_\lambda$ be a direct factor of $M/\mathfrak J_\lambda M$ and that $u_\lambda$ map a complement of $\operatorname{Ker}(u_\lambda)$ isomorphically onto $N/\mathfrak J_\lambda N$). We leave it to the reader to state and prove the propositions corresponding to \sref{0.19.1.8} and \sref{0.19.1.9} (in the analogue of \sref{0.19.1.8}, one must assume that $M$ is separated and complete and that $M_n$ is a projective $(A/\mathfrak J_n)$-module; in the analogue of \sref{0.19.1.9}, one must drop the hypothesis on the $N/\mathfrak J_\lambda N$ but assume instead that, for every $\lambda$, $M/\mathfrak J_\lambda M$ is a projective $(A/\mathfrak J_\lambda)$-module).
 \end{remark}
 
 \subsection{Formally projective modules}
@@ -773,7 +755,7 @@ this condition is always satisfied.
 
 \begin{env}[19.3.9]
 \label{0.19.3.9}
-We will now see that the property of being formally smooth implies properties of ``lifting'' of homomorphisms under more general conditions than those of the definition \sref{0.19.3.1}.
+We will now see that being formally smooth entails ``lifting'' properties for homomorphisms under more general conditions than those in the definition \sref{0.19.3.1}.
 \end{env}
 
 \oldpage[0\textsubscript{IV-1}]{84}
@@ -1803,9 +1785,7 @@ For $K$ to be a formally smooth $k$-algebra, it is necessary and sufficient that
 \end{theorem}
 
 \begin{proof}
-The necessity of the condition will be established in \sref{0.19.6.5.1} (and of course is not used until then);
-we will content ourselves here with proving that the condition is \emph{sufficient}.
-We distinguish two cases:
+The necessity of the condition will be established in \sref{0.19.6.5.1} (and of course will not be used before then); here we will confine ourselves to proving that the condition is \emph{sufficient}. We distinguish two cases:
 
 I. --- $K$ is a separable extension \emph{of finite type} of $k$.
 We know then (Bourbaki, \emph{Alg.}, chap.~V, \S\,9, n$^\circ$\,3, th.~2) that there exists a pure sub-extension $K'=k(T_1,\ldots,T_n)$ of $K$ such that $K$ is a finite separable algebraic extension of $K'$.
@@ -2166,9 +2146,7 @@ As for the uniqueness assertion, note that the ideals $\mathfrak{J}^h B$ (resp.\
 \begin{remarks}[19.7.3]
 \label{0.19.7.3}
 \begin{enumerate}
-  \item[\rm(i)] We note that the uniqueness assertion in \sref{0.19.7.2} is still valid if one only supposes that $B$ and $B'$ are complete \emph{for the $\mathfrak{J}$-preadic topologies}.
-We do not know whether one can similarly improve the existence assertion, that is, whether one can dispense with assuming the local ring $B_0$ to be complete (for its $\mathfrak{n}_0$-preadic topology, where $\mathfrak{n}_0$ denotes its maximal ideal) by only requiring that $B$ be complete for the $\mathfrak{J}$-preadic topology.
-When $A_0$ is complete for the $\mathfrak{m}$-preadic topology, one can see that this problem reduces to the following: if $B_0$ is a regular local Noetherian ring (not necessarily complete) containing the prime field $\mathbf{F}_p=\mathbf{Z}/p\mathbf{Z}$, does there exist for every $n>1$ a flat $(\mathbf{Z}/p^n\mathbf{Z})$-algebra $B$ such that $B/pB$ is isomorphic to $B_0$?
+  \item[\rm(i)] Note that the uniqueness assertion in \sref{0.19.7.2} still holds if we assume only that $B$ and $B'$ are complete \emph{for the $\mathfrak{J}$-preadic topologies}. We do not know whether the existence assertion can be improved in the same way, in other words, whether we can do without assuming that the local ring $B_0$ is \emph{complete} (for its $\mathfrak{n}_0$-preadic topology, with $\mathfrak{n}_0$ denoting its maximal ideal), and require only that $B$ be complete \emph{for the $\mathfrak{J}$-preadic topology}. When $A_0$ is complete for the $\mathfrak{m}$-preadic topology, one can see that this problem comes down to the following: if $B_0$ is a regular Noetherian local ring (not necessarily complete) containing the prime field $\mathbf{F}_p=\mathbf{Z}/p\mathbf{Z}$, is there for every $n>1$ a flat $(\mathbf{Z}/p^n\mathbf{Z})$-algebra $B$ such that $B/pB$ is isomorphic to $B_0$?
   \item[\rm(ii)] We note that in general, the isomorphism $v$ whose existence is asserted in \sref{0.19.7.2} is \emph{not unique} (cf.\ \sref{0.19.8.7}).
 \end{enumerate}
 \end{remarks}
@@ -2474,7 +2452,7 @@ On the other hand, $B$ is formally smooth only if $\rho$ is \emph{bijective}.
   \item[\rm(ii)] Let $A$ be a ring, $S$ a multiplicative subset of $A$; then $B=S^{-1}A$ is a \emph{formally \'{e}tale} $A$-algebra.
 Indeed, let $j:A\to B$ be the canonical homomorphism, $\rho:A\to E$ a ring homomorphism, $\mathfrak{J}$ a nilpotent ideal of $E$, $p:E\to C=E/\mathfrak{J}$ the canonical homomorphism.
 If $u:B\to C$ is an $A$-homomorphism, $u(s/1)$ is invertible in $C$ for $s\in S$ since $s/1$ is invertible in $B$; but $u(s/1)=p(\rho(s))$, and as $\mathfrak{J}$ is nilpotent, the fact that the image of $\rho(s)$ in $E/\mathfrak{J}$ is invertible implies that $\rho(s)$ is itself invertible in $E$ ($\mathbf{0_I}$, 7.1.12); one concludes that $\rho$ factors in a unique way as $A\xrightarrow{j}B\xrightarrow{v}E$, and one evidently has $u\circ j=(p\circ v)\circ j$, whence $u=p\circ v$, which proves our assertion.
-  \item[\rm(iii)] A finite separable extension $k'$ of a field $k$ is a formally smooth $k$-algebra \sref{0.19.6.1}; we will see later that for a \emph{finite type} extension $K$ of a field $k$ to be a formally \'{e}tale $k$-algebra, it is necessary and sufficient that it be formally unramified, and this is also equivalent to $K$ being a finite and separable extension of $k$ (21.7.4).
+  \item[\rm(iii)] A finite separable extension $k'$ of a field $k$ is a formally smooth $k$-algebra \sref{0.19.6.1}; we will see later that for an extension $K$ \emph{of finite type} of a field $k$ to be a formally étale $k$-algebra, it is necessary and sufficient that it be formally unramified, and that this is also equivalent to $K$ being a finite separable extension of $k$ (21.7.4).
   \item[\rm(iv)] A polynomial algebra $A[X_\alpha]_{\alpha\in I}$ over a ring $A$ is \emph{formally smooth} \sref{0.19.3.3} but \emph{not formally \'{e}tale} if $I$ is non-empty, as follows immediately from the definitions.
 \end{enumerate}
 \end{examples}

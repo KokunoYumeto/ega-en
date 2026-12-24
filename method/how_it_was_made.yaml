@@ -1,0 +1,263 @@
+# How this edition was made. Method: https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md
+# Our own instructions are in the public domain (CC0 1.0).
+edition: "Éléments de géométrie algébrique in English: the passages in which the authors speak to the reader, translated again (24 December 2026)"
+date: "24 December 2026"
+why: "Our English of EGA was accurate, but often stiff where the two authors turn to the reader: in the Introduction, at the openings of chapters and sections, and in remarks. These passages were translated again from the French, so that an English reader hears two people explaining what they are doing and why. Definitions, statements and proofs keep their English."
+what_this_book_taught_us:
+  - "Which passages: 244, about 19,000 English words, chosen by hand from the whole treatise. The French and the English were first matched paragraph by paragraph by a program, through formulas, reference numbers, names and lengths (13,097 pairs); the least certain matches were read one by one."
+  - "The two versions say the same thing. What has changed is the voice; the first English was accurate, and the differences are not corrections of errors."
+  - "A translator who is asked to note slips of the original finds some that had been overlooked. In IV, 6.5.5 (ii) the printed formulas for the integral closure of k[U,V]/(UV-(U+V)^3) are wrong: with t = (u-v)/(u+v) one has t^2 = 1-4(u+v), u = (1+t)(1-t^2)/8 and v = (1-t)(1-t^2)/8. In IV, 19.1.8 the print has K_0 for the whole complex, and in IV, 7.5.4 (i) the word \"local\" is missing. Each place has a note."
+  - "The words that were sent were compared by program with the machine-readable text of the printed volumes. Five places in the French text we had taken were wrong and were put right before sending."
+  - "Fourteen changes of meaning were planted in the texts for the two readers, who did not know where. They found all fourteen, and nine places besides where the English could be more exact or clearer."
+steps:
+  - what: "matching of the French and the English of the whole treatise, choice of the passages, requests"
+    model: "Claude Opus 5.6"
+    setting: "effort max, in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+  - what: "new English of the 244 passages, in three requests"
+    model: "gpt-6.2-sol"
+    setting: "reasoning effort max, Responses API, batch endpoint"
+    date: "24 December 2026"
+    cost: "$0.84"
+  - what: "comparison of every answer with the French by program: formulas, marks, commands, reference numbers, lengths"
+    model: "none: Python programs"
+    setting: "no model"
+    date: "24 December 2026"
+    cost: "none"
+  - what: "reading of every passage beside the French"
+    model: "Claude Opus 5.6"
+    setting: "effort high, two readers"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+  - what: "decision on every finding, notes on the misprints, links, build"
+    model: "Claude Opus 5.6"
+    setting: "effort max, in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+instructions_translation: |
+  You are translating a mathematical text into English, for an edition in which the original and your English stand side by side. The text is Éléments de géométrie algébrique by Alexander Grothendieck, written with the collaboration of Jean Dieudonné (eight parts, 1960 to 1967).
+  The readers are mathematicians who do not read French. They will rely on every sentence of yours as if it were the author's.
+
+  THE INPUT
+  The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. A displayed formula stands inside the paragraph as {{D3: \[ ... \]}}: you read it, because the sentence runs through it, and in your answer you write only its mark {{D3}}, at the place where it belongs in the English sentence. Words inside a display are in English already. Words in \text{...} inside a formula of the running text are translated there.
+  Here you translate the paragraphs in which the authors speak to the reader: the introduction, the openings of chapters and sections, remarks; the others have their English already. A line in round brackets shows you that English, often only its beginning and its end, or the heading of a section: read it, so that yours joins on and uses the same words for the same things; do not translate or repeat it.
+  Marks inside a paragraph: {{S1}} is the end of a page, {{N1}} the call of a note. Each stays exactly once, at the place in the English sentence that corresponds. The text of a note follows its paragraph under its own number, such as [P0894.N1], and is translated under that number.
+
+  THE ANSWER
+  Exactly this form, with nothing before the first marker line and nothing after the last:
+  =====BEGIN=====
+  [P01] the translation of paragraph P01, on one line
+  [P02] the translation of paragraph P02, on one line
+  [P02.N1] the translation of the note, on one line
+  ... every paragraph, each under its own number, in the same order
+  =====END=====
+  =====NOTES=====
+  P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+  =====END NOTES=====
+  <TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+  THE RULES
+  1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. What he himself writes in a third language (a motto in Greek, a line of Latin, a French quotation in a German book) stays in that language, letter for letter; give its meaning in the notes, kind quote.
+  2. Mathematics in the text ($...$) is copied character for character, never altered, corrected or modernized, and never turned into words; words never become formulas. Each formula and each mark {{D3}} appears as often as in the original. Its place follows the English sentence. When the English needs a comma, semicolon, colon or period directly after a display, write it after the mark.
+  3. Commands. \emph{...} and \textit{...} are what he stresses, \textbf{...} is bold, \textsc{...} small capitals; they and other commands stay around the corresponding English words. References stay as they are, with their parentheses and their letters: (4.6.6), (II, 5.3.4), (17.5.3, d)); so do \cite{...} and the references to other books, of which only the connecting words are translated ("chap. IV", "p.", "prop. 4" stay). The section sign stays. Quotation marks are written ``...'' or as in the text. A tie (~) before a formula stays where English also joins the word to it.
+  4. The author's voice is the heart of the work: see THE VOICE below. "Je" is "I", "nous" is "we", "on" is whatever he would say today: "one", "you", "we" or a passive. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+  5. A mistake of the original is translated as it stands and entered in the notes as slip.
+  6. Names of persons stand in the form usual in English; inside titles and quotations they stay as printed. In English a person's theorem is named in the English way: "le théorème de Cauchy" is "Cauchy's theorem". Titles of books and papers that he cites stay in their own language. "voir" is "see", "p. ex." is "e.g.", "càd" is "that is" or "i.e.", "NB" is "N.B.", "ssi" is "iff", "cqfd" is "q.e.d.".
+  7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+  8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "au plus" at most, "au moins" at least, "il faut et il suffit" it is necessary and sufficient, "ne ... que" only, "quelconque" any or arbitrary, "un seul" only one, "quel que soit" whatever ... may be. False friends: "actuellement" at present, "éventuellement" possibly, "sensiblement" appreciably, "suite" sequence (or "in what follows"), "démontrer" to prove, "or" now, "aussi" at the head of a sentence therefore. "sans doute" is "probably", not "without doubt". When a sentence can be read in two ways, the mathematics around it decides.
+
+  THE VOICE
+  Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+  a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+  b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+  c. His voice is what he chose. The grammar of French and the academic manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+  d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+  e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+  f. The small words carry his attitude: en effet, sans doute, du reste, d'ailleurs, il est vrai, précisément, enfin, au surplus, or, donc, certes, bref, au fond, bien sûr, tout de même. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+  g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+  h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+  i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+  j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+  What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+  When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+  British spelling, with -ize: centre, fibre, neighbourhood, behaviour, localize, generization. No modern terms that the author did not have.
+
+  BEFORE YOU ANSWER
+  Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+  Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every formula and every mark is there, that negations and conditions are right, and that every sentence that runs through a display reads as correct English from beginning to end.
+
+  (Here followed the glossary of the edition, some 170 lines, and then the paragraphs.)
+
+instructions_check: |
+  # Reading the new English of the passages in which Grothendieck speaks himself, beside the French (24 December 2026)
+
+  Written by Claude Opus 5.6 at effort max for readers (Claude Opus 5.6 at effort high).
+
+  Three works of Alexander Grothendieck have an English translation of ours:
+
+  - **lm**: *La Longue Marche à travers la théorie de Galois*, research notes of 1981, some 1,600 pages in his own hand;
+  - **der**: *Les Dérivateurs*, begun in October 1990, nearly two thousand pages, also by hand, never prepared for print;
+  - **ega**: *Éléments de géométrie algébrique*, printed from 1960 to 1967, written with Jean Dieudonné.
+
+  The paragraphs in which he speaks himself (in EGA: in which the two authors turn to the reader) were translated again, so that an English reader hears him. Everything else keeps its English. Your job is to find what is wrong in the new English of your paragraphs.
+
+  Your part NAME (for instance `der_2`) is in the message.
+
+  - `read/start_NAME.txt`: the glossary of the edition for your paragraphs. Read it first, in one call.
+  - `read/read_NAME.txt`: your paragraphs. F is the French, E the new English. A displayed formula stands as {{D1: ...}} in F and as {{D1}} in E; words inside a display are in English already. {{N1}} is the call of a note, whose text follows as F.N1 and E.N1; {{S1}} is a page mark, {{K1}} a place where he struck words out. A line in round brackets shows the English that stands before the paragraph, shortened; it is there to help you follow and is not to be judged. In **lm** and **der**, `\uline{..}` is what he underlined, `\inserted{..}` what he added between the lines, `\unsure{a|b}` a doubtful reading a with another possible reading b, `\illegible{3}` words that nobody could read.
+
+  Read in portions you can keep in mind (about 25 KB at a time), sentence by sentence, the French first. Write the findings of a portion before you open the next. Every call makes you read again all that came before it, so put things together: the rows of one portion and the opening of the next in one call.
+
+  ## How he talks
+
+  In the manuscripts he talks to himself and to a few friends, pen in hand. He says "je" all the time: what he is going to do, what he has just noticed, what he had forgotten, what he does not know. He corrects himself in the next line, puts half of a thought into brackets, and is never solemn: *itou*, *canulé*, *bordélique*, *machin*, "c'est idiot". How sure he is matters: "il semble bien", "je présume", "sans doute" (probably), "il est clair", "je n'ai pas vérifié" are five different things. A sentence may break off, and then it breaks off in English too. In EGA two people say "nous", exact, dry and courteous; now and then a sentence has an edge.
+
+  ## What to look for
+
+  For each sentence ask: does the English say the same, with the same conditions, negations, quantities, directions and certainty? Then: does a mathematician of today understand it at the first reading, and does it sound like a person talking? The mathematics decides where a sentence can be taken in two ways: work it out.
+
+  Findings are rows in `read/rows_NAME.tsv`, UTF-8, five columns with one TAB between them:
+
+      P0012 TAB kind TAB the English words as they stand, exactly, long enough to occur once in the paragraph TAB what should stand there TAB reason in at most fifteen words
+
+  For a note the first column is P0012.N1. Kinds:
+  - **meaning**: the English says something else than the French: a negation, a condition, a quantity, a direction, a degree of certainty, who did what, a word or clause lost or added.
+  - **term**: a technical word that is not the glossary's or not the usual one, or two words for one thing.
+  - **unclear**: a sentence a reader of today has to read twice, or that is not English.
+  - **voice**: something of the person speaking that is lost although English can carry it easily: a joke made neutral, a doubt made firm, a small word on which he leans, a plain word made grand.
+  - **slip**: a mistake of the French that shows in a sentence or formula: a wrong letter, sign, number or word. (Column 3 the French as it stands, column 4 what is meant.)
+
+  The rule that decides: **a new wording must read at least as easily, at the first reading, as the one it replaces.** Read your sentence aloud before you write it down. When the present English says the same thing and reads well, leave it, even if you would have said it otherwise. The order of the words, the number of sentences and the choice between two good words belong to the translator. Another construction is no error; another meaning, strength or certainty is. Formulas, commands and names stay as they are; report them only when one is missing, wrong or stands at the wrong place. **lm** and **der** are in American spelling, **ega** in British spelling with -ize.
+
+  A few changes of meaning have been planted in every file, to see how well this reading works; they look like ordinary errors.
+
+  ## At the end
+
+  Write one line to `read/rows_NAME.log`: how many paragraphs you read, how many rows of each kind, and any paragraph you did not read, with the reason. Your last message: those numbers, the findings that matter most, and what you could not settle. Change no other file, start no other agents, send nothing anywhere, use no git. If you need a file of your own, put it in `read/tmp_NAME/`.
+
+what_we_tried: |
+  # What we tried, what worked, what did not
+
+  Before we spent money on a whole book we made short tests, and some things we learned only on the way. This page goes with every edition we publish, so that you need not make the same tests again. All of it is from December 2026; the prices are those of the batch interfaces. How we work now is described in [METHOD.md](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md).
+
+  ## Why we do this
+
+  Much of the best mathematics of the nineteenth and early twentieth centuries exists in one language only, in scans that cannot be searched. A mathematician who does not read German, French or Italian cannot read it. A good translation of a whole book has become cheap: a few dollars and an evening. So we make them, give them away, and say how it is done, in the hope that others do the same for the books and the languages they care about.
+
+  ## Reading the scan
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | One reading by a strong model at a high setting, every page in two enlarged halves | A good text for 6 to 10 cents a page. Nothing shows where it is wrong. | Two cheaper readers, and a look at every place where they differ: 3 cents a page. |
+  | The same thirteen difficult pages in six settings ($2.16) | Claude Opus 5.6 read the same thing at low, medium and high effort, with one picture a page or with two: at most one small difference on the thirteen pages. Claude Haiku 5.5 at high effort differed at a dozen places, for a tenth of the price. | Opus at low effort reads first, Haiku second. |
+  | A model that sees only an enlarged strip decides the differences | Nearly always right. In Landau's book it took a speck for a sign, or one Greek letter for another, three times, and we followed it. | What it says is looked at on the whole page, and in a second copy of the book where a dot or a thin stroke decides. |
+  | Asking about a few examples of a difference that comes up often | In a paper by Frobenius a worn 0 had been read as 1 in 39 places. The answers were right, but nobody carried them over to the other places. | If one place of a group goes against the first reading, all of them are looked at. |
+  | Trusting two readers who agree | Both miss a sign that has lost a stroke in the print, such as ≤ that looks like <. | A program picks out these signs by their shape, and we look at them. |
+  | Trusting a typed text that volunteers had proofread | Maxwell's *Treatise* and Gibbs's papers at Wikisource looked finished, but pages marked as proofread still differed from the print in two to four places, mostly in formulas, indices and tables. | Every page is read beside the print by Claude Sonnet 5.6 at medium effort, with errors planted in the text: it found 1,160 of 1,163. Then the formulas are read for what they say, which brings out the misprints of the print itself. |
+  | Grok 4.7 as a reader of pages | At high effort 26 to 28 cents and eight minutes a page; at low effort 8 cents, with small slips. | We do not use it for pages. It was the judge in the tests below. |
+  | Looking for italics and spaced words by eye | In our German text of Emmy Noether's papers about two hundred stressed words and phrases had lost their stress, although every page had been looked at. | A program measures the slant and the spacing of every printed word and lists what the text does not mark ([tools/typeface.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). It needs less than a minute for a book. |
+  | The same program on a book that stresses by spacing alone | In Minkowski's *Geometrie der Zahlen* the gaps inside short words without tall letters gave many false alarms, and spaced words were hidden among them. | A second program learns the width of every letter from the plain words and compares each word with its letters ([tools/wordwidth.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). Spaced words are four to seven pixels a gap too wide, plain ones less than one. It found 25 stressed words that two readings had not marked. |
+  | Checking a finished text against a machine reading of the scan | One machine reading of Dirichlet's *Werke* differed from our text at 5,000 places, another at 8,400, nearly always by a mistake of the machine. | A program takes two machine readings and lists only the places where both disagree with our text and agree with each other ([tools/tworead.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). In the second volume of Dirichlet's *Werke* that was about 200 places out of 91,480 words, and four of them were mistakes of ours. It costs nothing. Formulas are not checked by it. |
+
+  ## Translating
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | The model writes the whole LaTeX again, formulas included | Two to five times the price (partly because the parts were small), and now and then an index had changed without a word. | A program takes the displayed formulas out and puts them back. The model reads them and returns only the words. |
+  | Short parts | At its highest setting GPT-6.2 Sol thinks 30,000 to 57,000 tokens about a request, almost whatever its length. A thousand words of prose cost 30 cents in parts of 1,900 words, 7 to 10 cents in parts of 4,000, and 4 to 4.5 cents in parts of 7,000. | Parts of about 7,000 words, or 50 to 60 printed pages. |
+  | A stronger model, GPT-6.3 Astra | Five times the price. In a blind comparison of the 53 passages that differed most it came out about even. | GPT-6.2 Sol. |
+  | Cutting the text at every displayed formula | Cheap and safe, but it cuts an author's sentences to pieces. | Whole paragraphs, with a mark for each displayed formula. |
+  | Asking for the author's voice in general words | A long text about the voice made the authors sound more alike. Without names, a judging model recognized the author in 90 percent of the passages; in the originals it was 99. | The text about the voice, and a page about how this author talks, made from the original. With it the judge was right in 99 percent. |
+  | Five prompts on the same seventeen passages by al-Khwārizmī and al-Battānī ($2.33) | With a page about the author the translation talked more than he does, cut his long sentence into five, and gave our own sample sentences back word for word. With a list of prohibitions it was exact and stiff. With the general text and two sentences more (“Keep the original imagery. Be exactly as formal as the author intended to sound …”) images, long sentences and tone stayed. Where he only reckons, all five were nearly the same. | The general text with the two sentences, for translations made from 24 December on. [The passages side by side](prompts_compared.md). |
+  | Translation by Claude Opus 5.6 | The closest to the words of the original. Read alone it mostly sounded like a translation, and it never came first in thirty comparisons. | Claude makes the glossary, checks the meaning and sets the book. |
+  | Translating a book anew that already had an accurate English version | The gain is in the passages where somebody talks or explains. Between chains of formulas there is little to gain. | Paragraphs with running text are translated again. |
+  | Leaving out the paragraphs with few words between the formulas | In Emmy Noether's papers the old stiff English was left standing in 292 paragraphs, side by side with the new. A second batch for them cost 76 cents. | Every paragraph with four words or more goes along. The short rest is searched for stiff phrases: "is put", "there results", "it is to be remarked that". |
+  | A book in which a dozen people speak | The second volume of Dirichlet's *Werke* has his own papers and letters, two memorial addresses, and letters by Gauss, Kronecker and Humboldt, in German, French and Latin. Our first English made them all sound alike. | A request holds what one person says in one language, or one correspondence, with the page about that person. It made fourteen requests and cost no more than the usual cutting by length. |
+
+  ## Checking
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | Comparing the formulas by program | All formulas were right, and still a section number, a stressed word, small capitals or a cited title had gone. | The program compares commands, numbers, notes, page marks and stress as well, paragraph by paragraph. |
+  | A second model reads the English beside the original | We plant wrong meanings in its copy, so that we know how much it finds: 27 of 28 in Landau, 40 of 42 in Riemann, 42 of 42 in Noether. Low, medium and high effort found the same. | Every paragraph is read this way. |
+  | Letting that reader improve the English | The text became more exact and harder to read. | A correction has to read at least as easily as what it replaces. |
+  | Taking the stress off the names of persons by a rule | The rule was made for Landau's *Handbuch*, where nearly every spaced capital is a name. In Minkowski's *Geometrie der Zahlen* it took about 200 stressed terms (boundary, interior, volume) for persons and set them plain, in the German and in the English alike, so that comparing the two showed nothing. | The names are listed for each book, and every build prints the words it took for names. |
+  | Comparing two builds of a book by their text | A picture that had been cut off did not show. | The pages are compared as pictures too. |
+  | Putting new paragraphs into an older translation | The older English had moved a conclusion out of a displayed formula, or a condition into one. So about ten clauses were lost or stood twice. Three small pieces that belonged to no paragraph had gone as well, among them a footnote. Six readers had read every paragraph and not noticed. | After the text is put back, programs compare all formulas, numbers, notes and headings with the original and list what has no partner ([tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). |
+  | Reading the source instead of the page | In the same book fifty commas and full stops stood behind their displayed formulas. In the LaTeX they looked right. | We look at some fifty printed pages of every book. |
+  | Setting a book in another language without telling LaTeX the language | In both our volumes of Dirichlet the German, French and Latin words were divided at the ends of lines by English rules ("relati-ven"). No warning shows this. | The language is set for every text. The words divided in the finished PDF are listed and read through once ([tools/divided.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). |
+  | A program that finds the pages for the glossary | It often chose a page where the word means something else. | We choose the page. The program checks that the term stands there in both languages. |
+  | Taking the words for peoples and religions from the older translation | In al-Battānī's tables of kings the emperor Julian is *al-ḥanīf*, a word that the Quran uses of Abraham. Nallino's Latin of 1907 has *paganus*, and our glossary and our tables had "the Pagan". In al-Khwārizmī's *Algebra* our list of contents still had the headings of the English of 1831, with a "dowry" where the Arabic speaks of the compensation due for intercourse with a slave woman, although Ruska had pointed it out in 1917. | Before a text goes out for translation, the glossary is gone through for such words, and so are headings, tables and index. The word is looked up in the text and in the writings of its own tradition, and the original stands in a note. |
+  | Trusting a table of symbols that a model had made | It looked right. | Readers compare every row with the papers, with mistakes planted in it: in Dirichlet's 207 rows they found all fourteen, and one real one. |
+  | Calling an edition complete because every chapter has its translation | In al-Battānī's *Zīj* 690 small notes, printed under the tables of places and stars, stood in English only as a few words in the tables, while the description said that everything was translated. A moderator at Hexagon noticed it. | A program compares original and translation page by page and note by note. Every page that is much shorter in English is looked at before we call an edition complete. |
+  | One English word where the original has two | Landau defines a *Polynom* as a *ganze rationale Funktion* with rational coefficients. The translation had “polynomial” for both, so his first definition ran in a circle. The reading beside the original did not notice, because every single sentence was right. | The definitions of a book are read once more by themselves, as a reader meets them. Landau's now has the older “rational integral function”. |
+  | Links set by a program at every “(5)” and “Theorem 12” | Most were right. Some led to the formula of the same number in another section, and references inside italic statements were missed. | Two lists are made and read: every link beside the first words of the place it leads to, and every reference that has no link. |
+  | Having a finished transcription checked by a third reader | The reader finds nothing, and nobody knows how hard it looked. | A program first spoils the text. In Dedekind's writings on ideals it put two errors on each of 72 pages drawn at random. The third reader found all 144 of them, and no mistake of ours. |
+  | Writing notes on what became of an author's questions, from what the model knew | For Dedekind one proof was placed in the wrong paper, and seven later results were missing. The remarks of Emmy Noether and Øystein Ore in his collected works had them. | The notes of earlier editors are read first and credited. Then every reference is looked up. |
+  | Listing a misprint from one scan | Of the first 68 for Landau four were specks, or type that had broken in one copy. In Eisenstein's papers somebody had corrected one library's copy with a pen, on ten pages, so neatly that the corrections pass for print. | A misprint that hangs on a dot or a missing stroke is looked up in a second copy, and two copies are compared page by page where we have them. |
+  | Asking readers to judge possible misprints | Of some six hundred places in Eisenstein's papers that looked like misprints about thirty were mistakes of our own transcription, mostly a single letter or sign. The first reading and two later ones had not seen them. | Every place is judged on the pictures of the page, with false entries hidden in the list. In Eisenstein 19 of 20 were recognized, and the twentieth led to a misprint that nobody had seen. |
+  | Putting page marks into a finished text | At 81 page marks two words had run together, because LaTeX drops the space behind a command. No comparison with the original showed it. | The words of the finished book are listed, and what is no word is looked up. |
+  | Taking the formulas over from the older version | In 47 places of Eisenstein's papers the full stop behind a displayed formula was missing, since the older English had gone on in another way. | [tools/ends.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools) lists the displays without a sign before a new sentence. |
+
+  ## What we do not know
+
+  - The judge of the voice was a model, and the tests were small. Whether a translation is good to read is for its readers to say, and we should like to hear from them.
+  - We have made the tests for English only. For another language the page about the author and the list of what makes a translation sound dead have to be made afresh.
+  - A mistake that both readers of a scan make in the same way is not found, unless it is one of the kinds we look for by program. Where a formula matters, look at the scan.
+
+  This page is dedicated to the public domain under CC0 1.0.
+
+do_it_yourself: |
+  # Doing this with a book, and a language, of your own
+
+  Everything in this folder is in the public domain (CC0 1.0): the instructions, the pages about the authors, the programs. Take them and change them. You need a scan or an editable text, an account for the batch interface of a model provider, some patience for the glossary, and somebody who likes to read in your language.
+
+  ## The steps
+
+  1. **Look for an editable text first.** Project Gutenberg, Wikisource and [our own editions](https://github.com/KokunoYumeto/modern-latex-manuscripts) have many classics as LaTeX or as plain text. Then you can skip the scan. Check that the work is free in your country: in the European Union that is 70 years after the death of the author, and the same holds for editors and translators whose words you use.
+  2. **If there is only a scan:** settle one form in LaTeX for everything the book prints ([transcription.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/transcription.txt)), and send ten to fifteen pages of different kinds as a test. Then let two different models read every page, compare the two readings by program, and look at every difference on the page ([differences.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/differences.txt)).
+  3. **Make the glossary in your language.** One or two hundred terms are enough for a book. Take the words from two or three textbooks that students read in your language now, and from an official word list if there is one, and write beside each term where it comes from. Where two words are in use, choose one and keep it. Note the words whose meaning has changed since the book was written. Then go through the list once more for words that come from colonial or church translations, above all with very old books: heathen, idol, barbarian, demon, saint, sin. Look up what the word means in the text itself and in the writings of its own tradition, say that in your language, and put the original word in a note.
+  4. **Say how the author should sound.** In our last comparison a general text about the voice ([voice.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/tools/voice.txt)) with two sentences more did best: keep the original imagery, and be exactly as formal as the author intended to sound ([the passages side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/prompts_compared.md)). Put it into your language. Before that we wrote a page about each author, with ten of their sentences translated by ourselves ([authors](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/authors)). With such a page a reader recognizes the author more easily, but the model can overdo what the page describes, or hand the sample sentences back. If you write one, take the samples from passages that you are not going to translate.
+  5. **Change the instruction for your language.** The list of what makes a translation sound dead is about English. Every language has its own list: words that only translations use, a passive nobody says, a word order taken over from the original. Say also how numbers, ordinals, names, titles and quotation marks are written.
+  6. **Cut the text.** Whole paragraphs with a number each; every displayed formula gets a mark, every footnote a mark and its own number. Our programs for this are in [tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools).
+  7. **Send two parts first,** one where the author talks and one full of proofs. Read them aloud. Change the instruction where it goes dead, and then send the rest, in parts of about 7,000 words.
+  8. **Check it twice.** A program compares formulas, numbers, commands, notes and stress with the original. Then another model reads every paragraph beside the original for the meaning ([check.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/check.txt)). Plant some wrong meanings in its copy, so that you know how much it finds. After that, give a chapter to somebody who knows the subject and your language, but not the original.
+  9. **Put it together and say how it was made:** which models at which settings, what it cost, what was checked and what was not.
+
+  ## What it costs
+
+  For a book of 500 pages, in December 2026: about $15 to transcribe the scan, $3 to $5 to translate, about $2 for the second model that checks. The answers of a batch came back after five to forty minutes. What takes the time is the rest: the glossary, the decisions, the reading and the layout. For us a model did most of that too, in a running session; for a long book this came to more than the readings and the translation together.
+
+  ## What a request looks like
+
+  One line of the batch file, for the interface of OpenAI. The instruction and the glossary come first and are the same in every request, so most of them cost only a tenth.
+
+  ```json
+  {"custom_id": "noether_06", "method": "POST", "url": "/v1/responses",
+   "body": {"model": "gpt-6.2-sol", "reasoning": {"effort": "max"}, "max_output_tokens": 128000,
+            "instructions": "the instruction + the glossary",
+            "input": "THE TEXT ..."}}
+  ```
+
+  A paragraph as it is sent (from Emmy Noether's paper of 1916 on the invariants of finite groups):
+
+  ```text
+  [P0699] Die endliche Gruppe $\Hgrp$ bestehe aus den $h$ linearen Transformationen (von
+  nichtverschwindender Determinante) $A_1\cdots A_h$, wobei durch $A_k$ die lineare Transformation
+  {{D1: \[ x_1^{(k)}=\sum_{\nu=1}^{n}a_{1\nu}^{(k)}x_\nu,\cdots,
+  x_n^{(k)}=\sum_{\nu=1}^{n}a_{n\nu}^{(k)}x_\nu \]}} oder abkürzend: $(x^{(k)})=A_k(x)$
+  dargestellt sei. ...
+  ```
+
+  and as it comes back:
+
+  ```text
+  [P0699] Let the finite group $\Hgrp$ consist of the $h$ linear transformations (with nonzero
+  determinant) $A_1\cdots A_h$, where $A_k$ denotes the linear transformation {{D1}}, or, for short,
+  $(x^{(k)})=A_k(x)$. ...
+  ```
+
+  A program puts the formula back where the mark stands. With the translation comes a short list: terms the model had to choose, mistakes it noticed in the original, and places it could not settle. That list is worth reading beside the scan.
+
+  If you make something with this, or find a better way, we should like to know: open an issue at https://github.com/KokunoYumeto/modern-latex-manuscripts/issues.

@@ -2,13 +2,9 @@
 \label{section:IV.6}
 
 \oldpage[IV-2]{134}
-Let $X$, $Y$ be two locally Noetherian preschemes, $f:X\to Y$ a morphism.
-For every $y\in Y$, the fibre $f^{-1}(y)=X\times_Y\Spec(\boldsymbol{k}(y))$ is also a locally Noetherian prescheme, since it suffices to see this when $Y=\Spec(\mathrm{A})$ and $X=\Spec(\mathrm{B})$ are spectra of Noetherian rings, and then $\mathrm{B}\otimes_\mathrm{A}\boldsymbol{k}(y)$ is a ring of fractions of the quotient ring $\mathrm{B}/\mathfrak{I}_y\mathrm{B}$, hence is Noetherian.
-We propose first of all in this paragraph to relate the properties of $X$, of $Y$, and of the fibres $f^{-1}(y)$ (where $y$ ranges over $Y$), under the hypothesis that the morphism $f$ is \emph{flat}.
-The questions treated will reduce to the study of relations between the Noetherian local rings $\sh{O}_y$, $\sh{O}_x$, and $\sh{O}_x\otimes_{\sh{O}_y}\boldsymbol{k}(y)$, the homomorphism $\sh{O}_y\to\sh{O}_x$ being local and making $\sh{O}_x$ a flat $\sh{O}_y$-module.
-In n\textsuperscript{os}~{\hyperref[IV.6.11]{6.11}} to~{\hyperref[IV.6.13]{6.13}} (rather separate from the rest of the paragraph, by their ``absolute'' rather than ``relative'' nature), we apply certain preceding results to find
+Let $X$, $Y$ be two locally Noetherian preschemes and $f:X\to Y$ a morphism. For every $y\in Y$, the fibre $f^{-1}(y)=X\times_Y\Spec(\boldsymbol{k}(y))$ is also a locally Noetherian prescheme. Indeed, it suffices to see this when $Y=\Spec(\mathrm{A})$ and $X=\Spec(\mathrm{B})$ are spectra of Noetherian rings, and then $\mathrm{B}\otimes_\mathrm{A}\boldsymbol{k}(y)$ is a ring of fractions of the quotient ring $\mathrm{B}/\mathfrak{I}_y\mathrm{B}$, so is Noetherian. Our first aim in this section is to relate the properties of $X$, $Y$ and the fibres $f^{-1}(y)$ (where $y$ runs through $Y$), on the assumption that the morphism $f$ is flat. The questions we consider will come down to the relations between the local Noetherian rings $\sh{O}_y$, $\sh{O}_x$ and $\sh{O}_x\otimes_{\sh{O}_y}\boldsymbol{k}(y)$, where the homomorphism $\sh{O}_y\to\sh{O}_x$ is local and makes $\sh{O}_x$ into a flat $\sh{O}_y$-module. In subsections \hyperref[IV.6.11]{6.11} to \hyperref[IV.6.13]{6.13} (rather separate from the rest of the section, since they are ``absolute'' rather than ``relative'' in nature), we apply some of the preceding results to find
 \oldpage[IV-2]{135}
-criteria allowing us to affirm that the \emph{singular locus} (or certain analogous sets) of certain preschemes are closed sets; these criteria will play an important role in~\textsection\,7.
+criteria ensuring that the \emph{singular locus} (or certain analogous sets) of certain preschemes is closed; these criteria will play an important role in §~7.
 
 \subsection{Flatness and dimension.}
 \label{subsection:IV.6.1}
@@ -536,14 +532,7 @@ Nagata has in fact given an example where $\mathrm{A}$ is \emph{normal} (hence s
 We cannot apply the proposition \sref{IV.6.5.3} to this case because the fibres $f^{-1}(y)$ do not necessarily satisfy property $(\mathrm{R}_i)$ at the points distinct from the closed point of $Y=\Spec(\mathrm{A})$.
 We will however show further on \sref{IV.7.8.3},~(v) that such phenomena do not arise for the local Noetherian rings that one encounters most often in applications.
 
-  \item The property for a prescheme of being \emph{integral} does not at all behave like the properties we have just examined in this number and the preceding ones: it can happen that $f:X\to Y$ is a flat morphism of finite type, that all the fibres $f^{-1}(y)$ are regular (and even geometrically regular \sref{IV.6.7.6}) and that $Y$ is integral, without $X$ being even locally integral.
-For example, let $k$ be an algebraically closed field of characteristic~$0$, and let $\mathrm{A}$ be the integral ring $k[\mathrm{U},\mathrm{V}]/(\mathrm{U}\mathrm{V}-(\mathrm{U}+\mathrm{V})^3)$ (whose spectrum is therefore a ``cubic with a double point''); $\mathrm{A}$ is not integrally closed, and if $u$, $v$ are the canonical images of $\mathrm{U}$, $\mathrm{V}$ in $\mathrm{A}$, the integral closure of $\mathrm{A}$ is the ring $\mathrm{C}=\mathrm{A}[t]$, with $t=(u-v)/(u+v)$, which satisfies the equation $t^2=1+u+v$, whence $u=\frac{1}{2}(t^3+t^2-t)$, $v=\frac{1}{2}(-t^3+t^2+t)$ and therefore $\mathrm{C}=k[t]$, isomorphic to a polynomial ring in one indeterminate over $k$.
-If $\mathfrak{m}=\mathrm{A} u+\mathrm{A} v$, the maximal ideal of $\mathrm{A}$ (corresponding to the ``double point'' of the cubic), there are two maximal ideals $\mathfrak{n}_1$, $\mathfrak{n}_2$ of $\mathrm{C}$, generated respectively by $t\setmin 1$ and $t+1$.
-Let $\mathrm{B}$ be the subring of the product $\mathrm{C}\times\mathrm{C}$ formed by the pairs of polynomials $(f,g)$ such that $f(1)=g(-1)$ and $f(-1)=g(1)$ ($\Spec(\mathrm{B})$ is the scheme obtained by ``gluing'' two copies of $\Spec(\mathrm{C})$, the point $\mathfrak{n}_1$ (resp.\ $\mathfrak{n}_2$) of one of the two copies being ``glued'' to the point $\mathfrak{n}_2$ (resp.\ $\mathfrak{n}_1$) of the other; cf.\ chap.~V, where this operation will be discussed in a general way).
-There are therefore two maximal ideals $\mathfrak{r}_1$, $\mathfrak{r}_2$ of $\mathrm{B}$ above the maximal ideal $\mathfrak{m}$ of $\mathrm{A}$.
-Moreover, as the ``gluing'' process commutes with localisation and completion, one easily verifies that the canonical homomorphisms $\hat{\mathrm{A}}_\mathfrak{m}\to\hat{\mathrm{B}}_{\mathfrak{r}_1}$ and $\hat{\mathrm{A}}_\mathfrak{m}\to\hat{\mathrm{B}}_{\mathfrak{r}_2}$ are bijective; consequently $\mathrm{B}_{\mathfrak{r}_1}$ and $\mathrm{B}_{\mathfrak{r}_2}$ are flat $\mathrm{A}_\mathfrak{m}$-modules (Bourbaki, \emph{Alg.\ comm.}, chap.~III, \textsection\,3, n\textsuperscript{o}\,5, prop.~10), having moreover the same residue field as $\mathrm{A}_\mathfrak{m}$.
-For every other maximal ideal $\mathfrak{p}$ of $\mathrm{A}$, it is immediate that there are two maximal ideals $\mathfrak{q}_1$, $\mathfrak{q}_2$ of $\mathrm{B}$ above $\mathfrak{p}$, and that the homomorphisms $\mathrm{A}_\mathfrak{p}\to\mathrm{B}_{\mathfrak{q}_1}$ and $\mathrm{A}_\mathfrak{p}\to\mathrm{B}_{\mathfrak{q}_2}$ are bijective.
-We see thus that the morphism $\Spec(\mathrm{B})\to\Spec(\mathrm{A})$ is flat and finite, and that all its fibres are geometrically regular (it is even \emph{\'etale}, as we will see later \sref{IV.17.6.3}); however it is immediate that $\mathrm{B}$ is not integral.
+  \item The property of being \emph{integral} for a prescheme behaves quite differently from the properties we have just examined in this subsection and the preceding ones: it can happen that $f:X\to Y$ is a flat morphism of finite type, that all the fibres $f^{-1}(y)$ are regular (and even geometrically regular \sref{IV.6.7.6}), and that $Y$ is integral without $X$ being even locally integral. For example, let $k$ be an algebraically closed field of characteristic $0$, and take the integral ring $\mathrm{A}=k[\mathrm{U},\mathrm{V}]/(\mathrm{U}\mathrm{V}-(\mathrm{U}+\mathrm{V})^3)$ (whose spectrum is thus a ``cubic with a double point''); $\mathrm{A}$ is not integrally closed, and if $u$ and $v$ are the canonical images of $\mathrm{U}$ and $\mathrm{V}$ in $\mathrm{A}$, the integral closure of $\mathrm{A}$ is the ring $\mathrm{C}=\mathrm{A}[t]$, with $t=(u-v)/(u+v)$ satisfying the equation $t^2=1-4(u+v)$, from which we get $u=\frac{1}{8}(1+t)(1-t^2)$, $v=\frac{1}{8}(1-t)(1-t^2)$\footnote{The printed French text has $t^2=1+u+v$, $u=\frac{1}{2}(t^3+t^2-t)$ and $v=\frac{1}{2}(-t^3+t^2+t)$, which do not satisfy $uv=(u+v)^3$.} and hence $\mathrm{C}=k[t]$, isomorphic to the polynomial ring in one indeterminate over $k$. If $\mathfrak{m}=\mathrm{A} u+\mathrm{A} v$, the maximal ideal of $\mathrm{A}$ (corresponding to the ``double point'' of the cubic), there are two maximal ideals $\mathfrak{n}_1$, $\mathfrak{n}_2$ of $\mathrm{C}$, generated respectively by $t-1$ and $t+1$. Now let $\mathrm{B}$ be the subring of the product $\mathrm{C}\times\mathrm{C}$ consisting of the pairs of polynomials $(f,g)$ such that $f(1)=g(-1)$ and $f(-1)=g(1)$ ($\Spec(\mathrm{B})$ is the scheme obtained by ``gluing'' two copies of $\Spec(\mathrm{C})$, with the point $\mathfrak{n}_1$ (resp. $\mathfrak{n}_2$) of one copy ``glued'' to the point $\mathfrak{n}_2$ (resp. $\mathfrak{n}_1$) of the other; cf. chap.~V, where this operation will be discussed in general). There are thus two maximal ideals $\mathfrak{r}_1$, $\mathfrak{r}_2$ of $\mathrm{B}$ above the maximal ideal $\mathfrak{m}$ of $\mathrm{A}$. Moreover, since ``gluing'' commutes with localization and completion, it is easy to check that the canonical homomorphisms $\hat{\mathrm{A}}_\mathfrak{m}\to\hat{\mathrm{B}}_{\mathfrak{r}_1}$ and $\hat{\mathrm{A}}_\mathfrak{m}\to\hat{\mathrm{B}}_{\mathfrak{r}_2}$ are bijective, and hence (Bourbaki, \emph{Alg. comm.}, chap.~III, \S~3, n\textsuperscript{o}~5, prop.~10) $\mathrm{B}_{\mathfrak{r}_1}$ and $\mathrm{B}_{\mathfrak{r}_2}$ are flat $\mathrm{A}_\mathfrak{m}$-modules and, moreover, have the same residue field as $\mathrm{A}_\mathfrak{m}$. For every other maximal ideal $\mathfrak{p}$ of $\mathrm{A}$, it is immediate that there are two maximal ideals $\mathfrak{q}_1$, $\mathfrak{q}_2$ of $\mathrm{B}$ above $\mathfrak{p}$, and that the homomorphisms $\mathrm{A}_\mathfrak{p}\to\mathrm{B}_{\mathfrak{q}_1}$ and $\mathrm{A}_\mathfrak{p}\to\mathrm{B}_{\mathfrak{q}_2}$ are bijective. We thus see that the morphism $\Spec(\mathrm{B})\to\Spec(\mathrm{A})$ is flat and finite, and that all its fibres are geometrically regular (it is even \emph{\'etale}, as we will see later \sref{IV.17.6.3}); yet it is immediate that $\mathrm{B}$ is not integral.
 \end{enumerate}
 \end{remarks}
 
@@ -830,7 +819,7 @@ Indeed it follows from \sref[0]{0.22.6.5} that the set of $x\in\mathrm{X}$ satis
 
 \begin{remark}[6.8.8]
 \label{IV.6.8.8}
-In \sref{IV.17.5.1}, we shall show that the equivalence of \emph{b)} and \emph{c')} in \sref{IV.6.8.6}, as well as the corollary \sref{IV.6.8.7}, remain valid without the Noetherian hypothesis on $\mathrm{X}$ and $\mathrm{Y}$, provided that one restricts to morphisms \emph{locally of finite presentation}.
+In \sref{IV.17.5.1}, we will show that the equivalence of b) and c') in \sref{IV.6.8.6}, as well as Corollary \sref{IV.6.8.7}, remains valid without any Noetherian hypothesis on $\mathrm{X}$ and $\mathrm{Y}$, provided we restrict ourselves to morphisms locally of finite presentation.
 \end{remark}
 
 \subsection{The theorem of generic flatness}
@@ -1932,15 +1921,7 @@ hence $(\mathfrak{a}\cap\mathfrak{c})/(\mathfrak{a}\cap\mathfrak{b})$ is also an
 $\mathfrak{c}/(\mathfrak{a}\cap\mathfrak{b})$ is also an $\mathrm{R}$-module of finite type.
 \end{proof}
 
-Let us note on the other hand that $\operatorname{Spec}(\mathrm{A})$ is made up of the closed point $\mathfrak{m}$ and of the generic
-point $(0)$, of residue fields $k$ and $\mathrm{K}$ respectively; as in the case where we
-are placed, the field of fractions of $\mathrm{B}$ and its residue field are respectively
-isomorphic to $\mathrm{K}$ and $k$, the fibres of the morphism $u:\operatorname{Spec}(\mathrm{B}'_{\mathfrak{p}'})\to\operatorname{Spec}(\mathrm{B})$ at the closed point
-and at the generic point of $\operatorname{Spec}(\mathrm{B})$ are respectively \emph{isomorphic} to the fibres of the morphism
-$\operatorname{Spec}(\mathrm{A}'_{\mathfrak{p}'})\to\operatorname{Spec}(\mathrm{A})$ at the closed point and at the generic point of $\operatorname{Spec}(\mathrm{A})$ $(\mathbf{I},~3.6.4)$, hence
-are \emph{geometrically normal} by hypothesis; as on the other hand the morphism $u$ is flat,
-we conclude that it is \emph{normal} $(6.8.1)$. But $\mathrm{B}$ and $\mathrm{B}'_{\mathfrak{p}'}$ are Noetherian and $\mathrm{B}$ is normal, hence
-$(6.5.4)$ $\mathrm{B}'_{\mathfrak{p}'}$ is \emph{normal}.
+Note also that $\operatorname{Spec}(\mathrm{A})$ consists of the closed point $\mathfrak{m}$ and the generic point $(0)$, with residue fields $k$ and $\mathrm{K}$ respectively; in the case we are considering, the field of fractions of $\mathrm{B}$ and its residue field are isomorphic to $\mathrm{K}$ and $k$ respectively, so the fibres of the morphism $u:\operatorname{Spec}(\mathrm{B}'_{\mathfrak{p}'})\to\operatorname{Spec}(\mathrm{B})$ at the closed point and the generic point of $\operatorname{Spec}(\mathrm{B})$ are isomorphic to the fibres of the morphism $\operatorname{Spec}(\mathrm{A}'_{\mathfrak{p}'})\to\operatorname{Spec}(\mathrm{A})$ at the closed point and the generic point of $\operatorname{Spec}(\mathrm{A})$, respectively (I, 3.6.4), and thus are geometrically normal by hypothesis. Since the morphism $u$ is also flat, it follows that it is normal (6.8.1). But since $\mathrm{B}$ and $\mathrm{B}'_{\mathfrak{p}'}$ are Noetherian and $\mathrm{B}$ is normal, we deduce from (6.5.4) that $\mathrm{B}'_{\mathfrak{p}'}$ is normal.
 
 This being so, $\mathrm{B}$ is union of the filtered increasing family of its finite sub-$\mathrm{A}$-algebras
 $\mathrm{A}_\alpha$; by flatness, $\mathrm{B}'$ is union of the filtered increasing family of the $\mathrm{A}'_\alpha=\mathrm{A}_\alpha\otimes_\mathrm{A}\mathrm{A}'$;
@@ -2136,12 +2117,7 @@ unibranch) at a point, it is necessary and it suffices that $\mathrm{X}_{\mathrm
 
 \begin{env}[6.15.2]
 \label{IV.6.15.2}
-One must take care that with the definitions of \sref{IV.6.15.1}, a \emph{local
-ring} $\mathrm{A}$ can be unibranch (resp.\ geometrically unibranch) \emph{without} $\operatorname{Spec}(\mathrm{A})$
-\emph{being so}; in other terms, it can happen that there are prime ideals $\mathfrak{p}$ of $\mathrm{A}$ such
-that $\mathrm{A}_\mathfrak{p}$ is not unibranch; it also amounts to the same to say that on a prescheme,
-the notion of geometrically unibranch point \emph{is not stable by generization}. We
-shall see this on the following example.
+We must keep in mind that, with the definitions of \sref{IV.6.15.1}, a local ring $\mathrm{A}$ may be unibranch (resp. geometrically unibranch) without $\operatorname{Spec}(\mathrm{A})$ being so; in other words, there may be prime ideals $\mathfrak{p}$ of $\mathrm{A}$ such that $\mathrm{A}_\mathfrak{p}$ is not unibranch; equivalently, on a prescheme the notion of a geometrically unibranch point is not stable under generization. We will see this in the following example.
 \end{env}
 
 \oldpage[IV-2]{177}
@@ -2179,11 +2155,7 @@ also geometrically unibranch since its residue field $\mathrm{K}$ is algebraical
 But in $\mathrm{A}$ the prime ideal $\mathfrak{p}$ generated by $u$ and $v$ is such that the integral
 closure $\mathrm{A}_\mathfrak{p}[t]$ of $\mathrm{A}_\mathfrak{p}$ is not a local ring.
 
-We shall however see further below $(9.7.10)$ that when $\mathrm{X}$ is a locally Noetherian prescheme
-such that, if $\mathrm{X}'$ is the normalization of $\mathrm{X}_{\mathrm{red}}$, the canonical morphism $\mathrm{X}'\to\mathrm{X}$
-is \emph{finite} (which will be the case if $\mathrm{X}$ is such that the rings of its affine open subsets are
-\emph{universally Japanese} $(\mathbf{0},~23.1.1)$), then the set of points $x\in\mathrm{X}$ where $\mathrm{X}$ is geometrically
-unibranch is \emph{locally constructible}.
+We will see later, however, in (9.7.10) that if $\mathrm{X}$ is a locally Noetherian prescheme such that, with $\mathrm{X}'$ the normalization of $\mathrm{X}_{\mathrm{red}}$, the canonical morphism $\mathrm{X}'\to\mathrm{X}$ is finite (as will be the case if $\mathrm{X}$ is such that the rings of its affine open subsets are universally Japanese (0, 23.1.1)), then the set of points $x\in\mathrm{X}$ at which $\mathrm{X}$ is geometrically unibranch is locally constructible.
 
 \begin{env}[6.15.3]
 \label{IV.6.15.3}

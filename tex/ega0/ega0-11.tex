@@ -6,10 +6,7 @@
 
 \begin{env}[11.1.1]
 \label{0.11.1.1}
-In what follows we will use a notion of spectral sequence more general than
-the one defined in (T, 2.4); keeping the notation of (T, 2.4), we will
-call a \emph{spectral sequence} in an abelian category $\boldsymbol{C}$ a
-system E consisting of the following elements:
+In what follows we will use a more general notion of a spectral sequence than the one defined in (T, 2.4); keeping the notation of (T, 2.4), by a \emph{spectral sequence} in an abelian category $\boldsymbol{C}$ we will mean a system E made up of the following elements:
 \begin{enumerate}
   \item[$a)$] A family $(E_r^{pq})$ of objects of $\boldsymbol{C}$ defined for
     $p\in\mathbb Z$, $q\in\mathbb Z$ and $r\geq2$.
@@ -380,11 +377,7 @@ to an abelian category $\boldsymbol{C}'$, we denote by
 $T(K^\bullet)$ (resp. $T(K_\bullet)$) the complex $(T(K^i))$ (resp.
 $(T(K_i))$) in $\boldsymbol{C}'$.
 
-We do not return to the definition of \emph{$\partial$-functors} (T, 2.1),
-except to point out that we will \emph{also} say $\partial$-functor instead of
-$\partial^*$-functor when the morphism $\partial$ decreases the degree by one
-unit, the context having to make this point precise each time if there can be any
-doubt.
+We will not go back over the definition of $\partial$-functors (T, 2.1), except to point out that we will also say $\partial$-functor instead of $\partial^*$-functor when the morphism $\partial$ lowers the degree by one, the context in each case making this clear if there is any room for doubt.
 
 Finally, we will say that a \emph{graded object} $(A_i)_{i\in\mathbb Z}$ of
 $\boldsymbol{C}$ is \emph{bounded below} (resp. \emph{above})
@@ -455,15 +448,7 @@ $Z_\infty(E_2^{pq}(K^\bullet))$ and $B_\infty(E_2^{pq}(K^\bullet))$ the
 canonical images in $E_2^{pq}(K^\bullet)$ of
 $Z_\infty^{pq}(K^\bullet)$ and $B_\infty^{pq}(K^\bullet)$.
 
-Finally, we denote by $F^p(\mathrm H^n(K^\bullet))$ the image in
-$\mathrm H^n(K^\bullet)$ of the morphism
-$\mathrm H^n(F^p(K^\bullet))\to\mathrm H^n(K^\bullet)$ arising from
-the canonical injection $F^p(K^\bullet)\to K^\bullet$; by the cohomology exact
-sequence, it is also the kernel of the morphism
-$\mathrm H^n(K^\bullet)\to\mathrm H^n(K^\bullet/F^p(K^\bullet))$. We
-thus define a filtration on
-$E^n(K^\bullet)=\mathrm H^n(K^\bullet)$; we will not give here
-the definition of the isomorphisms $\beta^{pq}$ either.
+Finally, we denote by $F^p(\mathrm H^n(K^\bullet))$ the image in $\mathrm H^n(K^\bullet)$ of the morphism $\mathrm H^n(F^p(K^\bullet))\to\mathrm H^n(K^\bullet)$ arising from the canonical injection $F^p(K^\bullet)\to K^\bullet$; by the cohomology exact sequence, it is also the kernel of the morphism $\mathrm H^n(K^\bullet)\to\mathrm H^n(K^\bullet/F^p(K^\bullet))$. This defines a filtration on $E^n(K^\bullet)=\mathrm H^n(K^\bullet)$; nor will we give here the definition of the isomorphisms $\beta^{pq}$.
 \end{env}
 
 \begin{env}[11.2.3]
@@ -508,24 +493,13 @@ that the spectral sequence $E(K^\bullet)$ is \emph{regular}.
 
 \begin{env}[11.3.1]
 \label{0.11.3.1}
-As regards the conventions concerning bicomplexes, we follow
-those of (T, 2.4) rather than those of (M), the two differentials $d'$, $d''$
-(of degree $+1$) of such a bicomplex
-$K^{\bullet\bullet}=(K^{ij})$ being therefore assumed to \emph{commute}.
-Suppose that \emph{one} of the following two conditions holds:
+As for the conventions for bicomplexes, we follow (T, 2.4) rather than (M), so the two differentials $d'$, $d''$ (of degree $+1$) of such a bicomplex $K^{\bullet\bullet}=(K^{ij})$ are assumed to \emph{commute}. Suppose that one of the following two conditions holds:
 \begin{enumerate}
   \item[$1^\circ$] \emph{Infinite direct sums} exist in $\boldsymbol{C}$.
   \item[$2^\circ$] For every $n\in\mathbb Z$, there are only a
     \emph{finite} number of pairs $(p,q)$ such that $p+q=n$ and $K^{pq}\ne0$.
 \end{enumerate}
-Then the bicomplex $K^{\bullet\bullet}$ defines a (simple) \emph{complex}
-$(K^{\prime n})_{n\in\mathbb Z}$, with
-$K^{\prime n}=\sum_{i+j=n}K^{ij}$, the differential $d$ (of degree
-$+1$) of this complex being given by
-$dx=d'x+(-1)^i d''x$ for $x\in K^{ij}$. When we speak in what follows
-of the (simple) \emph{complex} \emph{defined by a bicomplex $K^{\bullet\bullet}$}, it
-will always be understood that one of the preceding conditions is satisfied.
-We will adopt analogous conventions for multicomplexes.
+Then the bicomplex $K^{\bullet\bullet}$ defines a (simple) complex $(K^{\prime n})_{n\in\mathbb Z}$, with $K^{\prime n}=\sum_{i+j=n}K^{ij}$, whose differential $d$ (of degree $+1$) is given by $dx=d'x+(-1)^i d''x$ for $x\in K^{ij}$. When we speak in what follows of the (simple) complex \emph{defined by a bicomplex $K^{\bullet\bullet}$}, it will always be understood that one of the preceding conditions holds. We will adopt analogous conventions for multicomplexes.
 
 We denote by $K^{i,\bullet}$ (resp. $K^{\bullet,j}$) the simple complex
 $(K^{ij})_{j\in\mathbb Z}$ (resp. $(K^{ij})_{i\in\mathbb Z}$), and by
@@ -1802,22 +1776,7 @@ indeed, with the notation of the proof of
 (\hyperref[0.11.7.2]{11.7.2}), $N_{i,\bullet}$ is a resolution of
 $L_i$ such that $L_nT(N_{ij})=0$ for $n>0$ and every pair $(i,j)$, and it
 suffices to apply (\hyperref[0.11.6.3]{11.6.3}, (iii)).
-\item[{\rm(iii)}] The results of (\hyperref[0.11.7.2]{11.7.2}) generalize
-immediately to covariant multifunctors; for example,
-let $\boldsymbol{C}'$ be a second abelian category in which every object
-is a quotient of a projective object, $K'_{\bullet\bullet}$ a bicomplex of
-$\boldsymbol{C}'$ both of whose degrees are bounded below, and $T$ an
-additive covariant bifunctor from $\boldsymbol{C}\times\boldsymbol{C}'$ to an
-abelian category $\boldsymbol{C}''$. If $L_\bullet$ and $L'_\bullet$ are the
-simple complexes associated to $K_{\bullet\bullet}$ and
-$K'_{\bullet\bullet}$ respectively, we define the hyperhomology of $T$ with
-respect to the two bicomplexes $K_{\bullet\bullet}$,
-$K'_{\bullet\bullet}$ as the hyperhomology
-$\mathbf{L}_\bullet T(L_\bullet,L'_\bullet)$; applying
-(\hyperref[0.11.6.4]{11.6.4}) and
-(\hyperref[0.11.6.5]{11.6.5}), we have, just as in
-(\hyperref[0.11.7.2]{11.7.2}), six spectral sequences abutting to this
-hyperhomology, which we leave to the reader to write down.
+\item[{\rm(iii)}] We can immediately generalize the results of (\hyperref[0.11.7.2]{11.7.2}) to covariant multifunctors. For example, let $\boldsymbol{C}'$ be a second abelian category in which every object is a quotient of a projective object, $K'_{\bullet\bullet}$ a bicomplex of $\boldsymbol{C}'$ bounded below in both degrees, and $T$ an additive covariant bifunctor from $\boldsymbol{C}\times\boldsymbol{C}'$ to an abelian category $\boldsymbol{C}''$. If $L_\bullet$ and $L'_\bullet$ are the simple complexes associated to $K_{\bullet\bullet}$ and $K'_{\bullet\bullet}$ respectively, we define the hyperhomology of $T$ with respect to the two bicomplexes $K_{\bullet\bullet}$, $K'_{\bullet\bullet}$ as the hyperhomology $\mathbf{L}_\bullet T(L_\bullet,L'_\bullet)$; by applying (\hyperref[0.11.6.4]{11.6.4}) and (\hyperref[0.11.6.5]{11.6.5}), we get, just as in (\hyperref[0.11.7.2]{11.7.2}), six spectral sequences abutting to this hyperhomology, which we leave it to the reader to write down.
 \end{enumerate}
 \end{env}
 

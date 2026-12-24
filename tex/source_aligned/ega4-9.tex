@@ -1,11 +1,7 @@
 \section{Constructible properties}
 \label{section:IV.9}
 
-Let $S$ be a prescheme, $f:X\to S$ a morphism of \emph{finite presentation}~\sref{IV.1.6.1},
-$\sh{F}$ a quasi-coherent $\sh{O}_X$-Module of \emph{finite presentation}.
-We propose in this paragraph to give criteria ensuring, for example, that the set of $s\in S$ such that the $\kres(s)$-prescheme $X_s=f^{-1}(s)=X\times_S\operatorname{Spec}(\kres(s))$ has a certain property, or such that the $\sh{O}_{X_s}$-Module $\sh{F}_s=\sh{F}\otimes_{\sh{O}_S}\kres(s)$ has a certain property, is \emph{locally constructible}, or at least \emph{ind-constructible}~\sref{IV.1.9.4}; we will see that this is the case for the majority of properties that arise in algebraic Geometry.
-Assuming only $f$ \emph{locally of finite presentation}, we will also give~{\hyperref[IV.9.9]{(9.9)}} criteria for the set of points $x\in X$ where the fibre $X_{f(x)}$ (or the $\sh{O}_{X_{f(x)}}$-Module $\sh{F}_{f(x)}$) has a certain property, to be \emph{locally constructible}.
-We will see in \textsection12 that these results, together with the additional hypothesis that $f$ is \emph{flat} (resp.\ \emph{proper and flat}), allow us to prove that the sets considered in $X$ (resp.\ in $S$) are even \emph{open} in many cases.
+Let $S$ be a prescheme, $f:X\to S$ a morphism of \emph{finite presentation} \sref{IV.1.6.1}, and $\sh{F}$ a quasi-coherent $\sh{O}_X$-module of \emph{finite presentation}. Our aim in this section is to give criteria ensuring, for example, that the set of $s\in S$ for which the $\kres(s)$-prescheme $X_s=f^{-1}(s)=X\times_S\operatorname{Spec}(\kres(s))$ has a certain property, or for which the $\sh{O}_{X_s}$-module $\sh{F}_s=\sh{F}\otimes_{\sh{O}_S}\kres(s)$ has a certain property, is \emph{locally constructible}, or at least \emph{ind-constructible} \sref{IV.1.9.4}; we will see that this is the case for most of the properties that arise in Algebraic Geometry. Assuming only that $f$ is \emph{locally of finite presentation}, we will also give (\hyperref[IV.9.9]{9.9}) criteria for the set of points $x\in X$ at which the fibre $X_{f(x)}$ (or the $\sh{O}_{X_{f(x)}}$-module $\sh{F}_{f(x)}$) has a certain property to be \emph{locally constructible}. In \S~12 we will see that these results, together with the additional hypothesis that $f$ is \emph{flat} (resp. \emph{proper and flat}), allow us to prove that the sets in question in $X$ (resp. in $S$) are even \emph{open} in many cases.
 
 \subsection{The finite extension principle}
 \label{subsection:IV.9.1}
@@ -55,7 +51,7 @@ Frequently the set $\boldsymbol{C}$ is formed of \emph{fields} belonging to a se
 
 Since this is so, the condition~(i) is trivially satisfied, and one will verify generally the condition~(iii) of~\sref{IV.9.1.1} by noting that the field of fractions $K$ of $A$ is the inductive limit of the algebras $A_f$ (for the relation $D(f)\supset D(g)$), and by applying the results of \textsection8, taking into account eventually that the morphisms $D(g)\to D(f)$ are open immersions.
 
-On the other hand, when (i~\emph{bis}) is not satisfied, the proof of~(iii) is often more delicate, and is linked to constructibility criteria that will be developed further on.
+By contrast, when (i bis) is not satisfied, proving (iii) is often more delicate, and is linked to constructibility criteria that we will develop later.
 
 Here are some typical examples of application of the finite extension principle:
 
@@ -123,10 +119,8 @@ Then one of the two sets $E$, $S\setmin E$ (resp.\ the set $E$) contains a non-e
 \begin{remarks}[9.2.2]
 \label{IV.9.2.2}
 \begin{enumerate}[label=(\roman*)]
-  \item This is of course a convention of meta-mathematical language and not a mathematical definition properly speaking.
-We have analogous ``definitions'' for relations between $k$, one or more algebraic $k$-preschemes, $k$-morphisms between these preschemes, coherent Modules on these preschemes or homomorphisms between these Modules.
-  \item We will also need to consider relations involving \emph{constructible parts} of preschemes.
-For example, let $\boldsymbol{P}(X,Z,k)$ be a relation; we will say (by abuse of language) that $\boldsymbol{P}$ is a constructible (resp.\ ind-constructible) property of the constructible part $Z$ of $X$ if the following two conditions are satisfied:
+  \item This is of course a metamathematical convention about language, not a mathematical definition properly speaking. There are analogous ``definitions'' for relations involving $k$, one or more algebraic $k$-preschemes, $k$-morphisms between these preschemes, coherent modules on these preschemes, or homomorphisms between these modules.
+  \item We will also have to consider relations involving \emph{constructible subsets} of preschemes. For example, let $\boldsymbol{P}(X,Z,k)$ be a relation; we will say (by abuse of language) that $\boldsymbol{P}$ is a constructible (resp. ind-constructible) property of the constructible subset $Z$ of $X$ if the following two conditions are satisfied:
 \begin{enumerate}[label=$\arabic*^{\mathrm{o}}$]
   \item If $k$ is a field, $X$ an algebraic prescheme over $k$, $Z$ a \emph{constructible part} of $X$, $k'$ an extension of $k$, then for $\boldsymbol{P}(X,Z,k)$ to be true, it is necessary and sufficient that $\boldsymbol{P}(X_{(k')},p^{-1}(Z),k')$ be true ($p:X_{(k')}\to X$ being the canonical projection).
   \item Let $S$ be an integral Noetherian prescheme, of generic point $\eta$, $u:X\to S$ a morphism of finite type, $Z$ a \emph{constructible part of $X$}.
@@ -617,7 +611,7 @@ It suffices for this to take again $S=\operatorname{Spec}(k[\mathrm{T}])$, where
 \oldpage[IV-3]{71}
 that the quotient ring $B/(\mathrm{T}\setmin\alpha)B$ consequently has nilpotent elements; in other words, $X_s$ is not reduced for any $s\neq\eta$, whilst $X_\eta=\operatorname{Spec}(L)$ is integral.
 
-We shall see a little further on \sref{IV.9.7} that one obtains on the other hand constructible properties when one considers the ``geometric'' notions corresponding to the notions of irreducible, reduced, or integral prescheme \sref{IV.4.5} and \sref{IV.4.6}.
+By contrast, we will see a little later \sref{IV.9.7} that we get constructible properties when we consider the ``geometric'' notions corresponding to the notions of an irreducible, reduced or integral prescheme (\hyperref[IV.4.5]{4.5} and \hyperref[IV.4.6]{4.6}).
 \end{remark}
 
 \subsection{Constructibility of certain properties of morphisms}
